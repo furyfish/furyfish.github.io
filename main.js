@@ -126,7 +126,7 @@ const projectDetails = {
                 "Family-friendly fun — perfect for kids and adults alike"
             ],
             techs: ["Unity", "AI Drawing Recognition", "iOS", "iPad"],
-            image: "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/9a/d0/02/9ad002b1-145c-089e-9bbc-0dbfe3148b5b/AppIcon-0-0-1x_U007epad-0-1-0-85-220.png/512x512bb.jpg",
+            image: "assets/doodle_chef.png",
             links: [{ text: "App Store ↗", url: "https://apps.apple.com/vn/app/doodle-chef/id6773718699", type: "primary" }]
         },
         de: {
@@ -140,7 +140,7 @@ const projectDetails = {
                 "Familienfreundlicher Spaß — perfekt für Kinder und Erwachsene"
             ],
             techs: ["Unity", "KI-Zeichenerkennung", "iOS", "iPad"],
-            image: "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/9a/d0/02/9ad002b1-145c-089e-9bbc-0dbfe3148b5b/AppIcon-0-0-1x_U007epad-0-1-0-85-220.png/512x512bb.jpg",
+            image: "assets/doodle_chef.png",
             links: [{ text: "App Store ↗", url: "https://apps.apple.com/vn/app/doodle-chef/id6773718699", type: "primary" }]
         },
         vi: {
@@ -154,7 +154,7 @@ const projectDetails = {
                 "Vui nhộn cho cả gia đình — phù hợp cho trẻ em và người lớn"
             ],
             techs: ["Unity", "Nhận dạng AI", "iOS", "iPad"],
-            image: "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/9a/d0/02/9ad002b1-145c-089e-9bbc-0dbfe3148b5b/AppIcon-0-0-1x_U007epad-0-1-0-85-220.png/512x512bb.jpg",
+            image: "assets/doodle_chef.png",
             links: [{ text: "App Store ↗", url: "https://apps.apple.com/vn/app/doodle-chef/id6773718699", type: "primary" }]
         }
     },
@@ -341,7 +341,7 @@ const fallbackGames = [
         "name": "Doodle Chef",
         "genres": ["Games", "Casual"],
         "price": 0.0,
-        "image": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/9a/d0/02/9ad002b1-145c-089e-9bbc-0dbfe3148b5b/AppIcon-0-0-1x_U007epad-0-1-0-85-220.png/512x512bb.jpg",
+        "image": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/c2/af/cb/c2afcbfa-c117-4e55-25a5-1ad8457eeeaf/AppIcon-0-0-1x_U007epad-0-1-85-220.jpeg/512x512bb.jpg",
         "url": "https://apps.apple.com/vn/app/doodle-chef/id6773718699",
         "subtitle": "AI-Powered Drawing Kitchen"
     },
