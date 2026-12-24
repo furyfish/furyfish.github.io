@@ -18,7 +18,7 @@ const translations = {
         heroCtaContact: "💌 Say Hello",
 
         // Games
-        gamesSub: "🌟 OUR GAMES",
+        gamesSub: "🌟 OUR GAMES & APPS",
         gamesTitle: "Made with Love",
         gamesDesc: "Every game is a tiny world we poured our heart into. Free to play, fun to explore.",
 
@@ -27,7 +27,7 @@ const translations = {
         aboutTitle: "About Furyfish",
         aboutText1: "We're a tiny indie studio that believes games should feel like a warm cup of tea on a rainy afternoon. Our games are crafted with hand-drawn art, gentle melodies, and a whole lot of love.",
         aboutText2: "From playful cats that mimic your expressions to doodle kitchens where your drawings come alive — we make games that bring joy to everyday moments.",
-        statGamesLabel: "Games on App Store",
+        statGamesLabel: "Games & Apps on App Store",
         statStyleLabel: "Hand-drawn Art",
         statFreeLabel: "Free to Play",
 
@@ -55,7 +55,7 @@ const translations = {
         heroCtaGames: "🎮 Unsere Spiele",
         heroCtaContact: "💌 Sag Hallo",
 
-        gamesSub: "🌟 UNSERE SPIELE",
+        gamesSub: "🌟 UNSERE SPIELE & APPS",
         gamesTitle: "Mit Liebe gemacht",
         gamesDesc: "Jedes Spiel ist eine kleine Welt, in die wir unser ganzes Herz gesteckt haben. Kostenlos spielbar, Spaß garantiert.",
 
@@ -63,7 +63,7 @@ const translations = {
         aboutTitle: "Über Furyfish",
         aboutText1: "Wir sind ein winziges Indie-Studio, das glaubt, Spiele sollten sich anfühlen wie eine warme Tasse Tee an einem regnerischen Nachmittag. Unsere Spiele werden mit handgezeichneter Kunst, sanften Melodien und ganz viel Liebe gemacht.",
         aboutText2: "Von verspielten Katzen, die deine Mimik nachahmen, bis hin zu Doodle-Küchen, in denen deine Zeichnungen lebendig werden — wir machen Spiele, die Freude in den Alltag bringen.",
-        statGamesLabel: "Spiele im App Store",
+        statGamesLabel: "Spiele & Apps im App Store",
         statStyleLabel: "Handgezeichnete Kunst",
         statFreeLabel: "Kostenlos spielbar",
 
@@ -88,7 +88,7 @@ const translations = {
         heroCtaGames: "🎮 Game Của Chúng Tôi",
         heroCtaContact: "💌 Xin Chào",
 
-        gamesSub: "🌟 GAME CỦA CHÚNG TÔI",
+        gamesSub: "🌟 GAME & APP CỦA CHÚNG TÔI",
         gamesTitle: "Làm Bằng Cả Trái Tim",
         gamesDesc: "Mỗi trò chơi là một thế giới nhỏ mà chúng tôi đổ hết tâm huyết vào. Miễn phí, vui vẻ.",
 
@@ -96,7 +96,7 @@ const translations = {
         aboutTitle: "Về Furyfish",
         aboutText1: "Chúng tôi là một studio indie bé nhỏ tin rằng game nên mang cảm giác ấm áp như một tách trà nóng vào buổi chiều mưa. Game của chúng tôi được tạo ra bằng tranh vẽ tay, giai điệu nhẹ nhàng và thật nhiều tình yêu.",
         aboutText2: "Từ những chú mèo bắt chước biểu cảm của bạn đến những căn bếp vẽ nguệch ngoạc nơi tranh vẽ trở nên sống động — chúng tôi làm game để mang niềm vui đến những khoảnh khắc bình thường nhất.",
-        statGamesLabel: "Game trên App Store",
+        statGamesLabel: "Game & App trên App Store",
         statStyleLabel: "Tranh Vẽ Tay",
         statFreeLabel: "Miễn Phí",
 
@@ -245,6 +245,94 @@ const projectDetails = {
             image: "assets/emo_kat.png",
             links: [{ text: "App Store ↗", url: "https://apps.apple.com/vn/app/emo-kat/id6758240079", type: "primary" }]
         }
+    },
+    "6842925344": {
+        en: {
+            title: "Toy-Box Royale",
+            subtitle: "Toy-Box Battle Royale 100",
+            desc: "Welcome to the toy box, where 100 fighters drop in and only one becomes the Toy Champion! Toy-Box Royale is a fast, bite-sized battle royale built for your phone: quick matches, simple controls and a fresh fight for the crown every round.",
+            features: [
+                "Join a live match with up to 100 players, or play 1 vs 99 bots",
+                "Loot the Toy Blaster, Shotgun, Dart Sniper and Toy Mortar, or go in with your fists",
+                "Chase hot-air balloon airdrops and stay inside the shrinking safe zone",
+                "Pick from 8 toy skins, climb the Trophy Road and complete daily quests"
+            ],
+            techs: ["Godot", "Game Center", "iOS", "iPad"],
+            image: "assets/toy_box_royale.jpg",
+            links: [{ text: "App Store ↗", url: "https://apps.apple.com/vn/app/toy-box-royale/id6842925344", type: "primary" }]
+        },
+        de: {
+            title: "Toy-Box Royale",
+            subtitle: "Battle Royale mit 100 Spielzeugkämpfern",
+            desc: "Willkommen in der Spielzeugkiste, in der 100 Kämpfer antreten und nur einer Toy Champion wird! Toy-Box Royale ist ein schnelles Battle Royale fürs Handy: kurze Runden, einfache Steuerung und jedes Mal ein neuer Kampf um die Krone.",
+            features: [
+                "Live-Matches mit bis zu 100 Spielern oder 1 gegen 99 Bots",
+                "Finde Toy Blaster, Shotgun, Dart Sniper und Toy Mortar oder kämpfe mit den Fäusten",
+                "Jage Heißluftballon-Airdrops und bleib in der schrumpfenden Sicherheitszone",
+                "Wähle aus 8 Spielzeug-Skins, erklimme die Trophy Road und erfülle tägliche Quests"
+            ],
+            techs: ["Godot", "Game Center", "iOS", "iPad"],
+            image: "assets/toy_box_royale.jpg",
+            links: [{ text: "App Store ↗", url: "https://apps.apple.com/vn/app/toy-box-royale/id6842925344", type: "primary" }]
+        },
+        vi: {
+            title: "Toy-Box Royale",
+            subtitle: "Sinh Tồn 100 Chiến Binh Đồ Chơi",
+            desc: "Chào mừng đến với thùng đồ chơi, nơi 100 chiến binh đổ bộ và chỉ một người trở thành Toy Champion! Toy-Box Royale là game battle royale nhanh gọn dành cho điện thoại: trận đấu ngắn, điều khiển đơn giản, mỗi ván là một cuộc tranh vương miện mới.",
+            features: [
+                "Vào trận trực tuyến tối đa 100 người chơi, hoặc đấu 1 chọi 99 bot",
+                "Nhặt Toy Blaster, Shotgun, Dart Sniper, Toy Mortar, hoặc đánh tay không",
+                "Săn thùng tiếp tế từ khinh khí cầu và ở trong vòng an toàn đang thu hẹp",
+                "Chọn 1 trong 8 skin đồ chơi, leo Trophy Road và làm nhiệm vụ hằng ngày"
+            ],
+            techs: ["Godot", "Game Center", "iOS", "iPad"],
+            image: "assets/toy_box_royale.jpg",
+            links: [{ text: "App Store ↗", url: "https://apps.apple.com/vn/app/toy-box-royale/id6842925344", type: "primary" }]
+        }
+    },
+    "6763868677": {
+        en: {
+            title: "Mein Pass: German Citizenship",
+            subtitle: "Leben in Deutschland Test",
+            desc: "Mein Pass prepares you for the German naturalization test \"Leben in Deutschland\", with all exam questions free. It is an independent study app and is not affiliated with BAMF or any government authority.",
+            features: [
+                "All 310 exam questions: 300 general plus 10 for your federal state",
+                "Questions and detailed explanations in German, Vietnamese and English",
+                "Exam simulation with 33 questions, just like the real test",
+                "Learn offline, with no account or sign-in required"
+            ],
+            techs: ["SwiftUI", "Offline", "iOS", "iPad"],
+            image: "assets/mein_pass.jpg",
+            links: [{ text: "App Store ↗", url: "https://apps.apple.com/vn/app/mein-pass-german-citizenship/id6763868677", type: "primary" }]
+        },
+        de: {
+            title: "Mein Pass: Einbürgerungstest",
+            subtitle: "Leben in Deutschland Test",
+            desc: "Mein Pass bereitet dich auf den Einbürgerungstest „Leben in Deutschland“ vor, mit allen Prüfungsfragen kostenlos. Mein Pass ist eine unabhängige Lern-App und nicht mit dem BAMF oder einer Behörde verbunden.",
+            features: [
+                "Alle 310 Prüfungsfragen: 300 allgemeine plus 10 für dein Bundesland",
+                "Fragen und ausführliche Erklärungen auf Deutsch, Vietnamesisch und Englisch",
+                "Prüfungssimulation mit 33 Fragen wie im echten Test",
+                "Offline lernen ohne Registrierung oder Anmeldung"
+            ],
+            techs: ["SwiftUI", "Offline", "iOS", "iPad"],
+            image: "assets/mein_pass.jpg",
+            links: [{ text: "App Store ↗", url: "https://apps.apple.com/vn/app/mein-pass-german-citizenship/id6763868677", type: "primary" }]
+        },
+        vi: {
+            title: "Mein Pass: Thi Quốc Tịch Đức",
+            subtitle: "Luyện Thi Leben in Deutschland",
+            desc: "Mein Pass giúp bạn ôn thi nhập quốc tịch Đức \"Leben in Deutschland\" với toàn bộ câu hỏi miễn phí. Đây là ứng dụng học tập độc lập, không liên kết với BAMF hay bất kỳ cơ quan nhà nước nào.",
+            features: [
+                "Đủ 310 câu hỏi thi: 300 câu chung và 10 câu theo bang của bạn",
+                "Câu hỏi và giải thích chi tiết bằng tiếng Đức, Việt và Anh",
+                "Thi thử 33 câu như bài thi thật",
+                "Học offline, không cần tài khoản hay đăng nhập"
+            ],
+            techs: ["SwiftUI", "Offline", "iOS", "iPad"],
+            image: "assets/mein_pass.jpg",
+            links: [{ text: "App Store ↗", url: "https://apps.apple.com/vn/app/mein-pass-german-citizenship/id6763868677", type: "primary" }]
+        }
     }
 };
 
@@ -338,19 +426,19 @@ function initParticles() {
 const fallbackGames = [
     {
         "id": "6773718699",
-        "name": "Doodle Chef",
-        "genres": ["Games", "Casual"],
+        "name": "Doodle Chef: Draw & Cook",
+        "genres": ["Games", "Casual", "Puzzle", "Education"],
         "price": 0.0,
-        "image": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/c2/af/cb/c2afcbfa-c117-4e55-25a5-1ad8457eeeaf/AppIcon-0-0-1x_U007epad-0-1-85-220.jpeg/512x512bb.jpg",
+        "image": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/81/5a/9c/815a9cbc-c15e-6ed5-8afa-72c1a69cd7c7/AppIcon-0-0-1x_U007epad-0-1-85-220.png/512x512bb.jpg",
         "url": "https://apps.apple.com/vn/app/doodle-chef/id6773718699",
-        "subtitle": "AI-Powered Drawing Kitchen"
+        "subtitle": "Draw food, the game cooks it"
     },
     {
         "id": "6758212034",
         "name": "Ant Smash: Bug Smasher",
         "genres": ["Games", "Action"],
         "price": 0.0,
-        "image": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/2e/19/19/2e191922-49df-c8c3-31d7-17095ae5d0dd/AppIcon-0-0-1x_U007epad-0-1-0-85-220.png/512x512bb.jpg",
+        "image": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/43/2b/5a/432b5a54-57aa-b5f7-3540-e7b146bdd5c7/AppIcon-0-0-1x_U007epad-0-1-0-85-220.png/512x512bb.jpg",
         "url": "https://apps.apple.com/vn/app/ant-smash-bug-smasher/id6758212034",
         "subtitle": "Fun tapping game"
     },
@@ -362,6 +450,24 @@ const fallbackGames = [
         "image": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/25/84/8a/25848a50-9cd1-f952-65d7-42bc911380c5/AppIcon-0-0-1x_U007epad-0-1-85-220.png/512x512bb.jpg",
         "url": "https://apps.apple.com/vn/app/emo-kat/id6758240079",
         "subtitle": "Smile, Talk & Play with Cat"
+    },
+    {
+        "id": "6842925344",
+        "name": "Toy-Box Royale",
+        "genres": ["Games", "Action"],
+        "price": 0.0,
+        "image": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/1e/3a/15/1e3a15f8-4bc8-a7eb-2883-a3a27be7745d/AppIcon-0-0-1x_U007epad-0-11-0-85-220.png/512x512bb.jpg",
+        "url": "https://apps.apple.com/vn/app/toy-box-royale/id6842925344",
+        "subtitle": "Toy-Box Battle Royale 100"
+    },
+    {
+        "id": "6763868677",
+        "name": "Mein Pass: German Citizenship",
+        "genres": ["Education", "Reference"],
+        "price": 0.0,
+        "image": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/f6/59/5a/f6595a66-232a-294d-855c-04224db0a737/AppIcon-0-0-1x_U007epad-0-1-85-220.png/512x512bb.jpg",
+        "url": "https://apps.apple.com/vn/app/mein-pass-german-citizenship/id6763868677",
+        "subtitle": "Leben in Deutschland Test"
     }
 ];
 
@@ -385,6 +491,9 @@ function renderGames(games) {
     const t = translations[currentLang] || translations['en'];
 
     grid.innerHTML = '';
+    // Null when a cached older index.html loads this script
+    const statGames = document.getElementById('stat-games');
+    if (statGames) statGames.textContent = games.length;
 
     games.forEach(game => {
         const gamePrice = game.price === 0 ? "Free" : `$${game.price}`;

@@ -1,8 +1,11 @@
 # Dự án: furyfish-studio
  
-## 📅 Cập nhật mới nhất: 31/03/2026
+## 📅 Cập nhật mới nhất: 24/12/2026
  
 ### 🎮 Games
+- Thêm game: **Toy-Box Royale** (App ID: 6842925344).
+- Thêm app: **Mein Pass: German Citizenship** (App ID: 6763868677).
+- `update_games.py` tự tìm app mới theo Developer ID 1871483749.
 - Thêm game: **Doodle Chef** (App ID: 6773718699).
 - Thêm game: **Emo Kat** (App ID: 6758240079).
 - Tích hợp hình ảnh minh họa cho game:

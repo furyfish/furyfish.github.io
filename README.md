@@ -20,17 +20,9 @@ furyfish-studio/
 
 ## 🎮 Thêm Game Mới
 
-Mở file `games.json` và thêm game mới vào mảng:
+Chạy `python3 update_games.py`: script tự tìm app mới trên tài khoản App Store và cập nhật `games.json`.
 
-```json
-[
-    {
-        "name": "Tên Game",
-        "url": "https://apps.apple.com/...",
-        "image": "assets/your-game-image.png"
-    }
-]
-```
+Sau đó, trong `main.js`, thêm nội dung chi tiết (EN, DE, VI) vào `projectDetails` và chép danh sách mới vào `fallbackGames`.
 
 ## 🌍 Đa Ngôn Ngữ
 
@@ -49,10 +41,13 @@ Website hỗ trợ 3 ngôn ngữ:
 - **Multi-language**: Hỗ trợ EN, VI, ZH
 - **Animation**: Các hiệu ứng mượt mà, chuyên nghiệp
 
-## 📱 Danh Sách Game
+## 📱 Danh Sách Game & App
 
-1. **Ant Smash: Bug Smasher** - [App Store](https://apps.apple.com/vn/app/ant-smash-bug-smasher/id6758212034)
-2. **Emo Kat** - [App Store](https://apps.apple.com/vn/app/emo-kat/id6758240079)
+1. **Doodle Chef: Draw & Cook** - [App Store](https://apps.apple.com/vn/app/doodle-chef/id6773718699)
+2. **Ant Smash: Bug Smasher** - [App Store](https://apps.apple.com/vn/app/ant-smash-bug-smasher/id6758212034)
+3. **Emo Kat** - [App Store](https://apps.apple.com/vn/app/emo-kat/id6758240079)
+4. **Toy-Box Royale** - [App Store](https://apps.apple.com/vn/app/toy-box-royale/id6842925344)
+5. **Mein Pass: German Citizenship** - [App Store](https://apps.apple.com/vn/app/mein-pass-german-citizenship/id6763868677)
 
 ## 📬 Liên Hệ
 
