@@ -41,6 +41,15 @@ const translations = {
 
         // Buttons
         downloadBtn: "App Store",
+
+        free: "Free",
+        overview: "Overview",
+        highlights: "Highlights",
+        close: "Close",
+        themeToggle: "Dark mode",
+        skipLink: "Skip to main content",
+        pageTitle: "Furyfish Studio - Cozy Indie Games",
+        genres: {},
     },
     de: {
         navGames: "Spiele",
@@ -74,6 +83,15 @@ const translations = {
         footerText: "© 2026 Furyfish Studio · Mit 💚 und viel ☕ gemacht",
 
         downloadBtn: "App Store",
+
+        free: "Kostenlos",
+        overview: "Überblick",
+        highlights: "Highlights",
+        close: "Schließen",
+        themeToggle: "Dunkles Design",
+        skipLink: "Zum Inhalt springen",
+        pageTitle: "Furyfish Studio – Gemütliche Indie-Spiele",
+        genres: { Games: "Spiele", Casual: "Gelegenheitsspiel", Action: "Action", Family: "Familie", Simulation: "Simulation", Puzzle: "Puzzle", Education: "Bildung", Reference: "Nachschlagen" },
     },
     vi: {
         navGames: "Trò Chơi",
@@ -107,6 +125,15 @@ const translations = {
         footerText: "© 2026 Furyfish Studio · Làm bằng 💚 và thật nhiều ☕",
 
         downloadBtn: "App Store",
+
+        free: "Miễn phí",
+        overview: "Giới thiệu",
+        highlights: "Điểm nổi bật",
+        close: "Đóng",
+        themeToggle: "Giao diện tối",
+        skipLink: "Bỏ qua đến nội dung chính",
+        pageTitle: "Furyfish Studio - Game Indie Ấm Áp",
+        genres: { Games: "Trò chơi", Casual: "Phổ thông", Action: "Hành động", Family: "Gia đình", Simulation: "Mô phỏng", Puzzle: "Giải đố", Education: "Giáo dục", Reference: "Tra cứu" },
     }
 };
 
@@ -115,138 +142,130 @@ const translations = {
 // ============================================================================
 const projectDetails = {
     "6773718699": {
+        image: "assets/doodle_chef.png",
         en: {
-            title: "Doodle Chef",
-            subtitle: "AI-Powered Drawing Kitchen",
-            desc: "Doodle Chef is a creative cooking game where your hand-drawn doodles become the ingredients! Draw anything you can imagine and watch as AI recognizes your art and cooks up delicious virtual dishes. Perfect for all ages — unleash your inner chef and artist at the same time.",
+            title: "Doodle Chef: Draw & Cook",
+            subtitle: "Draw food, the game cooks it",
+            desc: "A cozy cooking game where you draw every ingredient yourself. Pick a dish, draw the egg, the onion, the carrot, and watch the meal come together. Finish a dish and a new sticker joins your collection.",
             features: [
-                "Draw ingredients with your finger and watch AI bring them to life",
-                "Dozens of recipes to discover by combining different doodles",
-                "Cozy hand-drawn art style with warm color palette",
-                "Family-friendly fun — perfect for kids and adults alike"
+                "Draw 21 everyday foods, from apples and bananas to fish and crab",
+                "Cook 8 dishes, from Egg Fried Rice to Pizza and Lobster Dinner",
+                "Drawings are recognized on your device and never leave it",
+                "Free to play, with ads. No subscriptions or in-app purchases",
+                "Play in English or Vietnamese"
             ],
-            techs: ["Unity", "AI Drawing Recognition", "iOS", "iPad"],
-            image: "assets/doodle_chef.png",
-            links: [{ text: "App Store ↗", url: "https://apps.apple.com/vn/app/doodle-chef/id6773718699", type: "primary" }]
+            techs: ["Unity", "AI Drawing Recognition", "iOS", "iPad"]
         },
         de: {
-            title: "Doodle Chef",
-            subtitle: "KI-gestützte Zeichenküche",
-            desc: "Doodle Chef ist ein kreatives Kochspiel, bei dem deine handgezeichneten Kritzeleien zu Zutaten werden! Zeichne alles, was du dir vorstellen kannst, und beobachte, wie die KI deine Kunst erkennt und köstliche virtuelle Gerichte zaubert.",
+            title: "Doodle Chef: Draw & Cook",
+            subtitle: "Zeichne Essen, das Spiel kocht es",
+            desc: "Ein gemütliches Kochspiel, in dem du jede Zutat selbst zeichnest. Wähle ein Gericht, zeichne das Ei, die Zwiebel, die Karotte und sieh zu, wie das Essen entsteht. Für jedes fertige Gericht bekommst du einen neuen Sticker.",
             features: [
-                "Zeichne Zutaten mit dem Finger und sieh, wie KI sie zum Leben erweckt",
-                "Dutzende Rezepte durch Kombination verschiedener Kritzeleien entdecken",
-                "Gemütlicher handgezeichneter Kunststil mit warmer Farbpalette",
-                "Familienfreundlicher Spaß — perfekt für Kinder und Erwachsene"
+                "Zeichne 21 alltägliche Lebensmittel, von Apfel und Banane bis Fisch und Krabbe",
+                "Koche 8 Gerichte, vom Eierreis bis zur Pizza und zum Hummer-Dinner",
+                "Zeichnungen werden auf deinem Gerät erkannt und verlassen es nie",
+                "Kostenlos spielbar, mit Werbung. Keine Abos, keine In-App-Käufe",
+                "Spielbar auf Englisch oder Vietnamesisch"
             ],
-            techs: ["Unity", "KI-Zeichenerkennung", "iOS", "iPad"],
-            image: "assets/doodle_chef.png",
-            links: [{ text: "App Store ↗", url: "https://apps.apple.com/vn/app/doodle-chef/id6773718699", type: "primary" }]
+            techs: ["Unity", "KI-Zeichenerkennung", "iOS", "iPad"]
         },
         vi: {
-            title: "Doodle Chef",
-            subtitle: "Bếp Vẽ Thông Minh AI",
-            desc: "Doodle Chef là trò chơi nấu ăn sáng tạo nơi những bức vẽ tay của bạn trở thành nguyên liệu! Vẽ bất cứ thứ gì bạn tưởng tượng và xem AI nhận diện tác phẩm của bạn rồi nấu nên những món ăn ảo thơm ngon. Phù hợp cho mọi lứa tuổi.",
+            title: "Doodle Chef: Draw & Cook",
+            subtitle: "Vẽ món ăn, game nấu cho bạn",
+            desc: "Game nấu ăn ấm cúng, nơi bạn tự vẽ từng nguyên liệu. Chọn một món, vẽ quả trứng, củ hành, củ cà rốt và xem bữa ăn dần hoàn thành. Nấu xong mỗi món, bạn được thêm một sticker vào bộ sưu tập.",
             features: [
-                "Vẽ nguyên liệu bằng ngón tay và xem AI biến chúng thành hiện thực",
-                "Hàng chục công thức để khám phá bằng cách kết hợp các bức vẽ khác nhau",
-                "Phong cách vẽ tay ấm áp, dễ thương",
-                "Vui nhộn cho cả gia đình — phù hợp cho trẻ em và người lớn"
+                "Vẽ 21 loại thực phẩm quen thuộc, từ táo, chuối đến cá, cua",
+                "Nấu 8 món, từ cơm chiên trứng đến pizza và tôm hùm",
+                "Hình vẽ được nhận diện ngay trên máy và không rời thiết bị",
+                "Miễn phí, có quảng cáo. Không thuê bao, không mua trong ứng dụng",
+                "Chơi bằng tiếng Anh hoặc tiếng Việt"
             ],
-            techs: ["Unity", "Nhận dạng AI", "iOS", "iPad"],
-            image: "assets/doodle_chef.png",
-            links: [{ text: "App Store ↗", url: "https://apps.apple.com/vn/app/doodle-chef/id6773718699", type: "primary" }]
+            techs: ["Unity", "Nhận dạng AI", "iOS", "iPad"]
         }
     },
     "6758212034": {
+        image: "assets/ant_smash.webp",
         en: {
             title: "Ant Smash: Bug Smasher",
-            subtitle: "Fast-Paced Tapping Fun",
-            desc: "Ant Smash is an addictive action-arcade game featuring high-frequency tap inputs, custom physics, and colorful animations. Tap to smash oncoming bugs before they cross the line! Simple to learn, hard to master.",
+            subtitle: "Fun tapping game",
+            desc: "A stress-relieving arcade game: tap to squash the ants before they escape, and protect your territory.",
             features: [
-                "Ultra-responsive multi-touch input",
-                "Smooth 60FPS on all devices",
-                "Dynamic difficulty that grows with you",
-                "Game Center leaderboards and achievements"
+                "Normal, fast, iron and boss ants, each with its own behavior",
+                "Ant Face Studio: put your own or a friend's photo on the Boss Ant",
+                "Build combos and beat your high score",
+                "Watch a quick ad to revive and keep your streak going"
             ],
-            techs: ["Unity", "C#", "iOS", "Game Center"],
-            image: "assets/ant_smash.png",
-            links: [{ text: "App Store ↗", url: "https://apps.apple.com/vn/app/ant-smash-bug-smasher/id6758212034", type: "primary" }]
+            techs: ["Unity", "C#", "iOS"]
         },
         de: {
             title: "Ant Smash: Bug Smasher",
-            subtitle: "Schnelles Tipp-Vergnügen",
-            desc: "Ant Smash ist ein packendes Action-Arcade-Spiel mit schnellen Klick-Eingaben, eigener Physik und bunten Animationen. Tippe, um die anstürmenden Insekten zu zerquetschen! Einfach zu lernen, schwer zu meistern.",
+            subtitle: "Lustiges Tipp-Spiel",
+            desc: "Ein entspannendes Arcade-Spiel: Tippe, um die Ameisen zu zerquetschen, bevor sie entkommen, und verteidige dein Revier.",
             features: [
-                "Superschnelle Multi-Touch-Eingabe",
-                "Flüssige 60 FPS auf allen Geräten",
-                "Dynamischer Schwierigkeitsgrad, der mit dir wächst",
-                "Game Center-Bestenlisten und Erfolge"
+                "Normale, schnelle, eiserne und Boss-Ameisen mit eigenem Verhalten",
+                "Ant Face Studio: Setze dein Foto oder das eines Freundes auf die Boss-Ameise",
+                "Sammle Combos und knacke deinen Highscore",
+                "Sieh dir eine kurze Werbung an, um weiterzuspielen"
             ],
-            techs: ["Unity", "C#", "iOS", "Game Center"],
-            image: "assets/ant_smash.png",
-            links: [{ text: "App Store ↗", url: "https://apps.apple.com/vn/app/ant-smash-bug-smasher/id6758212034", type: "primary" }]
+            techs: ["Unity", "C#", "iOS"]
         },
         vi: {
             title: "Ant Smash: Đập Kiến",
-            subtitle: "Trò Chơi Phản Xạ Vui Nhộn",
-            desc: "Ant Smash là game arcade vui nhộn đòi hỏi phản xạ nhanh nhạy! Chạm để đập các loại côn trùng đang di chuyển trên màn hình. Dễ chơi, khó thắng!",
+            subtitle: "Chạm để đập kiến",
+            desc: "Game arcade xả stress: chạm để đập lũ kiến trước khi chúng chạy thoát và bảo vệ lãnh thổ của bạn.",
             features: [
-                "Phản hồi đa chạm siêu nhanh",
-                "Mượt mà 60 FPS trên mọi thiết bị",
-                "Độ khó tự động tăng theo trình độ",
-                "Bảng xếp hạng Game Center toàn cầu"
+                "Kiến thường, kiến nhanh, kiến sắt và kiến trùm, mỗi loại một kiểu di chuyển",
+                "Ant Face Studio: ghép ảnh của bạn hoặc bạn bè lên kiến trùm",
+                "Nối combo và phá kỷ lục điểm của chính mình",
+                "Xem một quảng cáo ngắn để hồi sinh và chơi tiếp"
             ],
-            techs: ["Unity", "C#", "iOS", "Game Center"],
-            image: "assets/ant_smash.png",
-            links: [{ text: "App Store ↗", url: "https://apps.apple.com/vn/app/ant-smash-bug-smasher/id6758212034", type: "primary" }]
+            techs: ["Unity", "C#", "iOS"]
         }
     },
     "6758240079": {
+        image: "assets/emo_kat.webp",
         en: {
             title: "Emo Kat",
-            subtitle: "Your Virtual Cat Friend",
-            desc: "Emo Kat is an innovative pet simulation where you communicate with a virtual cat using your own facial expressions! The cat mirrors your smiles, winks, and head movements in real-time using your device's camera. A gentle, healing experience for all ages.",
+            subtitle: "Smile, Talk & Play with Cat",
+            desc: "A virtual pet that reacts to you. Using face tracking, the cat mirrors your expressions and responds to your voice in real time.",
             features: [
-                "Real-time face tracking with Apple TrueDepth camera",
-                "100% local processing — your data never leaves your device",
-                "Safe for children — COPPA compliant design",
-                "Soothing piano background music to heal your soul"
+                "Smile, frown or wink and the cat reacts",
+                "Say anything and the cat repeats it in a funny voice",
+                "Blow into the mic to make soap bubbles for the cat to chase",
+                "Collect stars and unlock outfits",
+                "All face tracking happens on your device"
             ],
-            techs: ["Unity 3D", "ARKit", "TrueDepth", "iOS"],
-            image: "assets/emo_kat.png",
-            links: [{ text: "App Store ↗", url: "https://apps.apple.com/vn/app/emo-kat/id6758240079", type: "primary" }]
+            techs: ["Unity 3D", "ARKit", "TrueDepth", "iOS"]
         },
         de: {
             title: "Emo Kat",
-            subtitle: "Dein virtueller Katzenfreund",
-            desc: "Emo Kat ist ein innovatives Haustier-Simulationsspiel, bei dem du über deine eigenen Gesichtsausdrücke mit einer virtuellen Katze kommunizierst! Die Katze spiegelt dein Lächeln, Blinzeln und deine Kopfbewegungen in Echtzeit.",
+            subtitle: "Lächle, sprich und spiele mit der Katze",
+            desc: "Ein virtuelles Haustier, das auf dich reagiert. Dank Gesichtsverfolgung spiegelt die Katze deine Mimik und antwortet in Echtzeit auf deine Stimme.",
             features: [
-                "Echtzeit-Gesichtsverfolgung mit Apple TrueDepth-Kamera",
-                "100% lokale Verarbeitung — deine Daten bleiben auf dem Gerät",
-                "Kindersicher — COPPA-konformes Design",
-                "Beruhigende Klaviermusik zur Entspannung"
+                "Lächle, runzle die Stirn oder zwinkere, und die Katze reagiert",
+                "Sag etwas, und die Katze plappert es mit lustiger Stimme nach",
+                "Puste ins Mikrofon, und die Katze jagt Seifenblasen",
+                "Sammle Sterne und schalte Outfits frei",
+                "Die Gesichtsverfolgung läuft komplett auf deinem Gerät"
             ],
-            techs: ["Unity 3D", "ARKit", "TrueDepth", "iOS"],
-            image: "assets/emo_kat.png",
-            links: [{ text: "App Store ↗", url: "https://apps.apple.com/vn/app/emo-kat/id6758240079", type: "primary" }]
+            techs: ["Unity 3D", "ARKit", "TrueDepth", "iOS"]
         },
         vi: {
             title: "Mèo Ảo Emo Kat",
-            subtitle: "Người Bạn Mèo Ảo Của Bạn",
-            desc: "Emo Kat là game mô phỏng thú cưng sáng tạo, cho phép bạn giao tiếp với chú mèo ảo bằng chính biểu cảm khuôn mặt! Chú mèo sẽ bắt chước nụ cười, nháy mắt và cử động đầu của bạn theo thời gian thực.",
+            subtitle: "Cười, trò chuyện và chơi cùng mèo",
+            desc: "Thú cưng ảo phản ứng theo bạn. Nhờ nhận diện khuôn mặt, chú mèo bắt chước biểu cảm và đáp lại giọng nói của bạn theo thời gian thực.",
             features: [
-                "Nhận diện khuôn mặt thời gian thực qua camera TrueDepth",
-                "Xử lý 100% trên thiết bị — dữ liệu không bao giờ rời máy",
-                "An toàn cho trẻ em — tuân thủ COPPA",
-                "Nhạc piano nhẹ nhàng xoa dịu tâm hồn"
+                "Cười, nhăn mặt hay nháy mắt, mèo sẽ phản ứng",
+                "Nói gì mèo cũng nhại lại bằng giọng hài hước",
+                "Thổi vào mic tạo bong bóng xà phòng cho mèo đuổi theo",
+                "Thu thập sao và mở khoá trang phục",
+                "Toàn bộ nhận diện khuôn mặt diễn ra trên thiết bị"
             ],
-            techs: ["Unity 3D", "ARKit", "TrueDepth", "iOS"],
-            image: "assets/emo_kat.png",
-            links: [{ text: "App Store ↗", url: "https://apps.apple.com/vn/app/emo-kat/id6758240079", type: "primary" }]
+            techs: ["Unity 3D", "ARKit", "TrueDepth", "iOS"]
         }
     },
     "6842925344": {
+        image: "assets/toy_box_royale.jpg",
         en: {
             title: "Toy-Box Royale",
             subtitle: "Toy-Box Battle Royale 100",
@@ -258,8 +277,6 @@ const projectDetails = {
                 "Pick from 8 toy skins, climb the Trophy Road and complete daily quests"
             ],
             techs: ["Godot", "Game Center", "iOS", "iPad"],
-            image: "assets/toy_box_royale.jpg",
-            links: [{ text: "App Store ↗", url: "https://apps.apple.com/vn/app/toy-box-royale/id6842925344", type: "primary" }]
         },
         de: {
             title: "Toy-Box Royale",
@@ -272,8 +289,6 @@ const projectDetails = {
                 "Wähle aus 8 Spielzeug-Skins, erklimme die Trophy Road und erfülle tägliche Quests"
             ],
             techs: ["Godot", "Game Center", "iOS", "iPad"],
-            image: "assets/toy_box_royale.jpg",
-            links: [{ text: "App Store ↗", url: "https://apps.apple.com/vn/app/toy-box-royale/id6842925344", type: "primary" }]
         },
         vi: {
             title: "Toy-Box Royale",
@@ -286,11 +301,10 @@ const projectDetails = {
                 "Chọn 1 trong 8 skin đồ chơi, leo Trophy Road và làm nhiệm vụ hằng ngày"
             ],
             techs: ["Godot", "Game Center", "iOS", "iPad"],
-            image: "assets/toy_box_royale.jpg",
-            links: [{ text: "App Store ↗", url: "https://apps.apple.com/vn/app/toy-box-royale/id6842925344", type: "primary" }]
         }
     },
     "6763868677": {
+        image: "assets/mein_pass.jpg",
         en: {
             title: "Mein Pass: German Citizenship",
             subtitle: "Leben in Deutschland Test",
@@ -302,8 +316,6 @@ const projectDetails = {
                 "Learn offline, with no account or sign-in required"
             ],
             techs: ["SwiftUI", "Offline", "iOS", "iPad"],
-            image: "assets/mein_pass.jpg",
-            links: [{ text: "App Store ↗", url: "https://apps.apple.com/vn/app/mein-pass-german-citizenship/id6763868677", type: "primary" }]
         },
         de: {
             title: "Mein Pass: Einbürgerungstest",
@@ -316,8 +328,6 @@ const projectDetails = {
                 "Offline lernen ohne Registrierung oder Anmeldung"
             ],
             techs: ["SwiftUI", "Offline", "iOS", "iPad"],
-            image: "assets/mein_pass.jpg",
-            links: [{ text: "App Store ↗", url: "https://apps.apple.com/vn/app/mein-pass-german-citizenship/id6763868677", type: "primary" }]
         },
         vi: {
             title: "Mein Pass: Thi Quốc Tịch Đức",
@@ -330,8 +340,6 @@ const projectDetails = {
                 "Học offline, không cần tài khoản hay đăng nhập"
             ],
             techs: ["SwiftUI", "Offline", "iOS", "iPad"],
-            image: "assets/mein_pass.jpg",
-            links: [{ text: "App Store ↗", url: "https://apps.apple.com/vn/app/mein-pass-german-citizenship/id6763868677", type: "primary" }]
         }
     }
 };
@@ -360,13 +368,15 @@ function setTheme(theme) {
     activeTheme = theme;
     localStorage.setItem('furyfishTheme', theme);
     document.documentElement.setAttribute('data-theme', theme);
+    document.getElementById('theme-toggle')?.setAttribute('aria-pressed', theme === 'dark');
 }
 
 // ============================================================================
 // 🌍 MULTI-LANGUAGE SYSTEM
 // ============================================================================
 function initLanguage() {
-    currentLang = localStorage.getItem('furyfishLang') || 'en';
+    const saved = localStorage.getItem('furyfishLang');
+    currentLang = translations[saved] ? saved : 'en';  // old visitors may still have 'zh' saved
     updateLanguageDOM(currentLang);
 
     document.querySelectorAll('.lang-btn').forEach(btn => {
@@ -388,12 +398,18 @@ function updateLanguageDOM(lang) {
     document.querySelectorAll('[data-i18n]').forEach(el => {
         const key = el.getAttribute('data-i18n');
         if (t && t[key]) {
-            el.innerHTML = t[key];
+            el.textContent = t[key];
         }
     });
+    document.querySelectorAll('[data-i18n-aria]').forEach(el => {
+        el.setAttribute('aria-label', t[el.dataset.i18nAria]);
+    });
+    document.documentElement.lang = lang;
+    document.title = t.pageTitle;
 
     document.querySelectorAll('.lang-btn').forEach(btn => {
         btn.classList.toggle('active', btn.dataset.lang === lang);
+        btn.setAttribute('aria-pressed', btn.dataset.lang === lang);
     });
 }
 
@@ -402,7 +418,7 @@ function updateLanguageDOM(lang) {
 // ============================================================================
 function initParticles() {
     const container = document.getElementById('particles');
-    if (!container) return;
+    if (!container || window.matchMedia('(prefers-reduced-motion: reduce)').matches) return;
 
     const count = Math.min(Math.floor(window.innerWidth / 80), 15);
     
@@ -430,7 +446,7 @@ const fallbackGames = [
         "genres": ["Games", "Casual", "Puzzle", "Education"],
         "price": 0.0,
         "image": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/81/5a/9c/815a9cbc-c15e-6ed5-8afa-72c1a69cd7c7/AppIcon-0-0-1x_U007epad-0-1-85-220.png/512x512bb.jpg",
-        "url": "https://apps.apple.com/vn/app/doodle-chef/id6773718699",
+        "url": "https://apps.apple.com/app/doodle-chef/id6773718699",
         "subtitle": "Draw food, the game cooks it"
     },
     {
@@ -439,7 +455,7 @@ const fallbackGames = [
         "genres": ["Games", "Action"],
         "price": 0.0,
         "image": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/43/2b/5a/432b5a54-57aa-b5f7-3540-e7b146bdd5c7/AppIcon-0-0-1x_U007epad-0-1-0-85-220.png/512x512bb.jpg",
-        "url": "https://apps.apple.com/vn/app/ant-smash-bug-smasher/id6758212034",
+        "url": "https://apps.apple.com/app/ant-smash-bug-smasher/id6758212034",
         "subtitle": "Fun tapping game"
     },
     {
@@ -448,7 +464,7 @@ const fallbackGames = [
         "genres": ["Games", "Family", "Simulation"],
         "price": 0.0,
         "image": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/25/84/8a/25848a50-9cd1-f952-65d7-42bc911380c5/AppIcon-0-0-1x_U007epad-0-1-85-220.png/512x512bb.jpg",
-        "url": "https://apps.apple.com/vn/app/emo-kat/id6758240079",
+        "url": "https://apps.apple.com/app/emo-kat/id6758240079",
         "subtitle": "Smile, Talk & Play with Cat"
     },
     {
@@ -457,7 +473,7 @@ const fallbackGames = [
         "genres": ["Games", "Action"],
         "price": 0.0,
         "image": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/1e/3a/15/1e3a15f8-4bc8-a7eb-2883-a3a27be7745d/AppIcon-0-0-1x_U007epad-0-11-0-85-220.png/512x512bb.jpg",
-        "url": "https://apps.apple.com/vn/app/toy-box-royale/id6842925344",
+        "url": "https://apps.apple.com/app/toy-box-royale/id6842925344",
         "subtitle": "Toy-Box Battle Royale 100"
     },
     {
@@ -466,7 +482,7 @@ const fallbackGames = [
         "genres": ["Education", "Reference"],
         "price": 0.0,
         "image": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/f6/59/5a/f6595a66-232a-294d-855c-04224db0a737/AppIcon-0-0-1x_U007epad-0-1-85-220.png/512x512bb.jpg",
-        "url": "https://apps.apple.com/vn/app/mein-pass-german-citizenship/id6763868677",
+        "url": "https://apps.apple.com/app/mein-pass-german-citizenship/id6763868677",
         "subtitle": "Leben in Deutschland Test"
     }
 ];
@@ -485,47 +501,53 @@ async function fetchAndRenderGames() {
     }
 }
 
+// games.json is filled from the App Store API, so escape it before it becomes HTML
+const esc = value => String(value ?? '').replace(/[&<>"']/g, c => `&#${c.charCodeAt(0)};`);
+const storeLink = 'target="_blank" rel="noopener noreferrer"';
+
 function renderGames(games) {
     const grid = document.getElementById('games-grid');
     if (!grid) return;
     const t = translations[currentLang] || translations['en'];
-
-    grid.innerHTML = '';
     // Null when a cached older index.html loads this script
     const statGames = document.getElementById('stat-games');
     if (statGames) statGames.textContent = games.length;
 
-    games.forEach(game => {
-        const gamePrice = game.price === 0 ? "Free" : `$${game.price}`;
-        const genreTags = game.genres
-            ? game.genres.slice(0, 3).map(g => `<span class="game-tag">${g}</span>`).join('')
-            : '';
+    document.getElementById('hero-apps').innerHTML = games.map(game => `
+        <li><a href="${esc(game.url)}" ${storeLink} aria-label="${esc(game.name)} – App Store">
+            <img src="${esc(game.image)}" alt="" width="56" height="56">
+            <span>${esc(game.name.split(':')[0])}</span>
+        </a></li>`).join('');
 
-        const cardHTML = `
-        <article class="game-card" data-project-id="${game.id}">
+    grid.innerHTML = games.map(game => {
+        const details = projectDetails[game.id];
+        // English subtitle follows the App Store; other languages use our translation
+        const subtitle = currentLang === 'en' ? game.subtitle : details?.[currentLang]?.subtitle || game.subtitle;
+        const price = game.price === 0 ? t.free : `$${game.price}`;
+        const tags = (game.genres || []).slice(0, 3)
+            .map(g => `<span class="game-tag">${esc(t.genres[g] || g)}</span>`).join('');
+        const title = details
+            ? `<button type="button" class="card-open" aria-haspopup="dialog">${esc(game.name)}</button>`
+            : esc(game.name);
+
+        return `
+        <article class="game-card" data-project-id="${esc(game.id)}">
             <div class="game-card-media">
-                <div class="game-icon-wrapper">
-                    <img src="${game.image || ''}" alt="${game.name}" class="game-icon-img" loading="lazy">
-                </div>
+                <img src="${esc(details?.image || game.image)}" alt="" class="game-card-art" width="800" height="800" loading="lazy">
             </div>
             <div class="game-card-info">
-                <div class="game-card-tags">${genreTags}</div>
-                <h3 class="game-card-title">${game.name}</h3>
-                <p class="game-card-subtitle">${game.subtitle || ''}</p>
+                <div class="game-card-tags">${tags}</div>
+                <h3 class="game-card-title">${title}</h3>
+                <p class="game-card-subtitle">${esc(subtitle)}</p>
                 <div class="game-card-footer">
-                    <span class="game-price">${gamePrice}</span>
-                    <a href="${game.url}" target="_blank" rel="noopener noreferrer" class="game-store-btn" onclick="event.stopPropagation();">
+                    <span class="game-price">${esc(price)}</span>
+                    <a href="${esc(game.url)}" ${storeLink} class="game-store-btn" onclick="event.stopPropagation();">
                         ${t.downloadBtn} ↗
                     </a>
                 </div>
             </div>
         </article>`;
-
-        const wrapper = document.createElement('div');
-        wrapper.innerHTML = cardHTML.trim();
-        const cardEl = wrapper.firstElementChild;
-        grid.appendChild(cardEl);
-    });
+    }).join('');
 
     setupCardInteractions();
 }
@@ -534,69 +556,45 @@ function renderGames(games) {
 // 💫 CARD INTERACTIONS
 // ============================================================================
 function setupCardInteractions() {
+    // The title button handles keyboard users; its click bubbles up to the card
     document.querySelectorAll('.game-card').forEach(card => {
-        card.addEventListener('click', () => {
-            const projectId = card.getAttribute('data-project-id');
-            openProjectModal(projectId);
-        });
+        card.addEventListener('click', () => openProjectModal(card.dataset.projectId));
     });
 }
 
 // ============================================================================
-// 🗂️ MODAL CONTROLLER
+// 🗂️ MODAL CONTROLLER (native <dialog>: focus, Escape and inert page come free)
 // ============================================================================
 function initModalController() {
     const modal = document.getElementById('project-modal');
-    const closeBtn = document.getElementById('modal-close');
-    
-    if (closeBtn && modal) {
-        closeBtn.addEventListener('click', closeProjectModal);
-        
-        modal.addEventListener('click', (e) => {
-            if (e.target === modal) closeProjectModal();
-        });
-
-        window.addEventListener('keydown', (e) => {
-            if (e.key === 'Escape' && modal.classList.contains('active')) {
-                closeProjectModal();
-            }
-        });
-    }
+    document.getElementById('modal-close').addEventListener('click', () => modal.close());
+    modal.addEventListener('click', (e) => {
+        if (e.target === modal) modal.close();  // backdrop
+    });
 }
 
 function openProjectModal(id) {
     const details = projectDetails[id];
-    if (!details) return;
+    const game = loadedGamesCache.find(g => g.id === id);
+    if (!details || !game) return;
 
     const modal = document.getElementById('project-modal');
-    const langDetails = details[currentLang] || details['en'];
+    const text = details[currentLang] || details['en'];
+    const image = document.getElementById('modal-image');
 
-    document.getElementById('modal-project-title').textContent = langDetails.title;
-    document.getElementById('modal-desc').textContent = langDetails.desc;
-    document.getElementById('modal-image').src = langDetails.image;
-    
-    document.getElementById('modal-tech').innerHTML = langDetails.techs.map(tech => 
-        `<span class="modal-tech-badge">${tech}</span>`
-    ).join('');
+    document.getElementById('modal-project-title').textContent = text.title;
+    document.getElementById('modal-desc').textContent = text.desc;
+    image.src = details.image;
+    image.alt = text.title;
+    document.getElementById('modal-tech').innerHTML = text.techs
+        .map(tech => `<span class="modal-tech-badge">${tech}</span>`).join('');
+    document.getElementById('modal-features').innerHTML = text.features
+        .map(f => `<li>${f}</li>`).join('');
+    document.getElementById('modal-links-container').innerHTML =
+        `<a href="${esc(game.url)}" ${storeLink} class="btn-primary">App Store ↗</a>`;
 
-    document.getElementById('modal-features').innerHTML = langDetails.features.map(f => 
-        `<li>${f}</li>`
-    ).join('');
-
-    document.getElementById('modal-links-container').innerHTML = langDetails.links.map(l => 
-        `<a href="${l.url}" target="_blank" rel="noopener noreferrer" class="btn-primary" style="padding: 10px 20px; font-size:0.9rem;">${l.text}</a>`
-    ).join('');
-
-    modal.classList.add('active');
-    document.body.style.overflow = 'hidden';
-}
-
-function closeProjectModal() {
-    const modal = document.getElementById('project-modal');
-    if (modal) {
-        modal.classList.remove('active');
-        document.body.style.overflow = '';
-    }
+    modal.showModal();
+    modal.querySelector('.modal-content').scrollTop = 0;
 }
 
 // ============================================================================

@@ -3,11 +3,6 @@ import json
 import re
 import urllib.request
 import sys
-import ssl
-
-ctx = ssl.create_default_context()
-ctx.check_hostname = False
-ctx.verify_mode = ssl.CERT_NONE
 
 DEVELOPER_ID = "1871483749"
 
@@ -16,12 +11,12 @@ def fetch_developer_urls():
     lookup_url = f"https://itunes.apple.com/lookup?id={DEVELOPER_ID}&entity=software&country=vn&limit=200"
     try:
         req = urllib.request.Request(lookup_url, headers={'User-Agent': 'Mozilla/5.0'})
-        with urllib.request.urlopen(req, context=ctx) as response:
+        with urllib.request.urlopen(req) as response:
             data = json.loads(response.read().decode('utf-8'))
     except Exception as e:
         print(f"Warning: Could not look for new apps: {e}")
         return []
-    return [r['trackViewUrl'].split('?')[0] for r in data['results'] if r.get('wrapperType') == 'software']
+    return [r['trackViewUrl'].split('?')[0].replace('/vn/app/', '/app/') for r in data['results'] if r.get('wrapperType') == 'software']
 
 def fetch_app_data(url, old_subtitle=''):
     # Extract ID from url
@@ -34,7 +29,7 @@ def fetch_app_data(url, old_subtitle=''):
     lookup_url = f"https://itunes.apple.com/lookup?id={app_id}&country=vn"
     try:
         req = urllib.request.Request(lookup_url, headers={'User-Agent': 'Mozilla/5.0'})
-        with urllib.request.urlopen(req, context=ctx) as response:
+        with urllib.request.urlopen(req) as response:
             data = json.loads(response.read().decode('utf-8'))
             if data['resultCount'] == 0:
                 print(f"Warning: No API result for {app_id}")
@@ -58,7 +53,7 @@ def fetch_app_data(url, old_subtitle=''):
     # 3. Scrape subtitle from the App Store page HTML
     try:
         req = urllib.request.Request(url, headers={'User-Agent': 'Mozilla/5.0'})
-        with urllib.request.urlopen(req, context=ctx) as response:
+        with urllib.request.urlopen(req) as response:
             html = response.read().decode('utf-8')
             
             # Try to find subtitle in the shoebox data or meta tags
@@ -70,10 +65,9 @@ def fetch_app_data(url, old_subtitle=''):
             if sub_match:
                 result['subtitle'] = sub_match.group(1).strip()
             else:
-                # Fallback to the first sentence of the description
+                # Keep the known subtitle; description only for new apps
                 desc = app_data.get('description', '')
-                first_sentence = desc.split('\n')[0]
-                result['subtitle'] = first_sentence.strip()
+                result['subtitle'] = old_subtitle or desc.split('\n')[0][:100].strip()
                     
     except Exception as e:
         print(f"Warning: Could not fetch HTML for {app_id} to get subtitle: {e}")

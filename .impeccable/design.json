@@ -1,0 +1,107 @@
+{
+  "schemaVersion": 2,
+  "generatedAt": "2026-12-06T00:00:00Z",
+  "title": "Design System: Furyfish Studio",
+  "extensions": {
+    "colorMeta": {
+      "coral": { "role": "primary", "displayName": "Sunset Coral", "canonical": "#E87461", "tonalRamp": ["#4A1D14","#7A2F22","#A8442F","#D05B45","#E87461","#EE9382","#F4B5A8","#FADBD4"] },
+      "apricot": { "role": "primary", "displayName": "Apricot Glow", "canonical": "#F4A460", "tonalRamp": ["#4D2D10","#7A4A1B","#A86A2B","#D58A44","#F4A460","#F7BB86","#FAD3B0","#FDEBD9"] },
+      "meadow-green": { "role": "secondary", "displayName": "Meadow Green", "canonical": "#5BA67D", "tonalRamp": ["#14301F","#22503A","#337457","#468F6A","#5BA67D","#82BC9B","#AAD2BC","#D4E9DD"] },
+      "cream-paper": { "role": "neutral", "displayName": "Cream Paper", "canonical": "#FFF8F0", "tonalRamp": ["#3D2E1F","#6B5744","#9B8A78","#C9BBAB","#E6DACB","#F3EADD","#FAF2E7","#FFF8F0"] },
+      "cocoa-ink": { "role": "neutral", "displayName": "Cocoa Ink", "canonical": "#3D2E1F", "tonalRamp": ["#1A130C","#2A2015","#3D2E1F","#55432F","#6B5744","#8A7866","#9B8A78","#C4B8A8"] }
+    },
+    "typographyMeta": {
+      "display": { "displayName": "Display", "purpose": "Hero title only." },
+      "headline": { "displayName": "Headline", "purpose": "Section titles." },
+      "title": { "displayName": "Title", "purpose": "Game card titles." },
+      "body": { "displayName": "Body", "purpose": "Paragraphs and descriptions." },
+      "label": { "displayName": "Label", "purpose": "Tags, buttons, nav links." }
+    },
+    "shadows": [
+      { "name": "soft", "value": "0 8px 32px rgba(100, 80, 60, 0.08)", "purpose": "Resting cards, nav and panels." },
+      { "name": "hover", "value": "0 16px 48px rgba(100, 80, 60, 0.14)", "purpose": "Hovered cards and the modal." },
+      { "name": "accent-glow", "value": "0 6px 24px rgba(232, 116, 97, 0.2)", "purpose": "Coral glow under buttons." }
+    ],
+    "motion": [
+      { "name": "bounce", "value": "all 0.5s cubic-bezier(0.34, 1.56, 0.64, 1)", "purpose": "Buttons and cards springing up on hover." },
+      { "name": "smooth", "value": "all 0.3s cubic-bezier(0.4, 0, 0.2, 1)", "purpose": "Nav and quiet state changes." }
+    ],
+    "breakpoints": [
+      { "name": "lg", "value": "1024px" },
+      { "name": "md", "value": "768px" },
+      { "name": "sm", "value": "480px" }
+    ]
+  },
+  "components": [
+    {
+      "name": "Primary Button",
+      "kind": "button",
+      "refersTo": "button-primary",
+      "description": "Gradient pill for the main action.",
+      "html": "<a class=\"ds-btn-primary\" href=\"#\">🎮 Our Games</a>",
+      "css": ".ds-btn-primary{display:inline-flex;align-items:center;gap:8px;background:linear-gradient(135deg,#E87461 0%,#F4A460 100%);color:#2E2117;text-decoration:none;padding:14px 28px;border-radius:9999px;font-family:Quicksand,Nunito,sans-serif;font-weight:700;font-size:.95rem;box-shadow:0 6px 24px rgba(232,116,97,.2);transition:all .5s cubic-bezier(.34,1.56,.64,1)}.ds-btn-primary:hover{transform:translateY(-3px);box-shadow:0 12px 36px rgba(232,116,97,.3)}.ds-btn-primary:focus-visible{outline:3px solid #5BA67D;outline-offset:3px}"
+    },
+    {
+      "name": "Secondary Button",
+      "kind": "button",
+      "refersTo": "button-secondary",
+      "description": "Translucent pill for the quieter action.",
+      "html": "<a class=\"ds-btn-secondary\" href=\"#\">💌 Say Hello</a>",
+      "css": ".ds-btn-secondary{display:inline-flex;align-items:center;gap:8px;background:rgba(255,255,255,.85);border:1.5px solid rgba(180,140,100,.2);color:#3D2E1F;text-decoration:none;padding:14px 28px;border-radius:9999px;font-family:Quicksand,Nunito,sans-serif;font-weight:700;font-size:.95rem;transition:all .5s cubic-bezier(.34,1.56,.64,1)}.ds-btn-secondary:hover{transform:translateY(-3px);border-color:#E87461}.ds-btn-secondary:focus-visible{outline:3px solid #5BA67D;outline-offset:3px}"
+    },
+    {
+      "name": "Game Tag",
+      "kind": "chip",
+      "refersTo": "game-tag",
+      "description": "Genre label on a game card.",
+      "html": "<span class=\"ds-tag\">Casual</span>",
+      "css": ".ds-tag{display:inline-block;background:rgba(232,116,97,.08);border:1px solid rgba(180,140,100,.2);color:#E87461;font-family:Quicksand,Nunito,sans-serif;font-size:.7rem;font-weight:700;padding:3px 10px;border-radius:9999px;text-transform:uppercase;letter-spacing:.5px}"
+    },
+    {
+      "name": "Game Card",
+      "kind": "card",
+      "refersTo": "game-card",
+      "description": "Frosted card with app icon, tags, subtitle, price and store button.",
+      "html": "<article class=\"ds-card\"><div class=\"ds-card-media\"><div class=\"ds-icon\"></div></div><div class=\"ds-card-info\"><h3>Doodle Chef</h3><p>AI-Powered Drawing Kitchen</p><div class=\"ds-card-foot\"><span class=\"ds-free\">Free</span><a class=\"ds-store\" href=\"#\">App Store</a></div></div></article>",
+      "css": ".ds-card{background:rgba(255,255,255,.85);border:1.5px solid rgba(180,140,100,.2);border-radius:24px;overflow:hidden;box-shadow:0 8px 32px rgba(100,80,60,.08);width:260px;font-family:Nunito,sans-serif;color:#3D2E1F;transition:all .5s cubic-bezier(.34,1.56,.64,1)}.ds-card:hover{transform:translateY(-8px);border-color:#E87461;box-shadow:0 16px 48px rgba(100,80,60,.14)}.ds-card-media{display:flex;justify-content:center;padding:32px;background:linear-gradient(135deg,rgba(232,116,97,.05),rgba(91,166,125,.05))}.ds-icon{width:100px;height:100px;border-radius:28px;background:linear-gradient(135deg,#E87461,#F4A460);box-shadow:0 8px 32px rgba(0,0,0,.15)}.ds-card-info{padding:20px 24px 24px}.ds-card-info h3{font-family:Quicksand,sans-serif;font-size:1.25rem;margin:0 0 6px}.ds-card-info p{font-size:.9rem;color:#6B5744;margin:0}.ds-card-foot{display:flex;justify-content:space-between;align-items:center;margin-top:14px;padding-top:14px;border-top:1px solid rgba(180,140,100,.2)}.ds-free{color:#5BA67D;background:rgba(91,166,125,.1);border:1px solid rgba(91,166,125,.2);padding:4px 12px;border-radius:9999px;font-family:Quicksand,sans-serif;font-weight:700;font-size:.9rem}.ds-store{background:linear-gradient(135deg,#E87461,#F4A460);color:#2E2117;text-decoration:none;padding:8px 18px;border-radius:9999px;font-family:Quicksand,sans-serif;font-weight:700;font-size:.8rem}"
+    },
+    {
+      "name": "Navigation Pill",
+      "kind": "nav",
+      "refersTo": "nav",
+      "description": "Sticky frosted pill with brand, links and controls.",
+      "html": "<nav class=\"ds-nav\"><span class=\"ds-brand\">🐟 Furyfish Studio</span><span class=\"ds-links\"><a href=\"#\">Games</a><a href=\"#\">About</a><a href=\"#\">Contact</a></span></nav>",
+      "css": ".ds-nav{display:flex;justify-content:space-between;align-items:center;gap:24px;padding:12px 24px;background:rgba(255,248,240,.85);border:1px solid rgba(180,140,100,.2);border-radius:9999px;box-shadow:0 8px 32px rgba(100,80,60,.08);font-family:Quicksand,sans-serif}.ds-brand{font-weight:700;font-size:1.2rem;color:#3D2E1F}.ds-links{display:flex;gap:20px}.ds-links a{color:#6B5744;text-decoration:none;font-size:.95rem;font-weight:600}.ds-links a:hover{color:#E87461}.ds-links a:focus-visible{outline:2px solid #5BA67D;outline-offset:3px}"
+    }
+  ],
+  "narrative": {
+    "northStar": "The Meadow Postcard",
+    "overview": "The site reads like a sunny postcard sent from a small studio: a bright sky, drifting clouds and layered green hills sit fixed behind the page, and soft frosted cards float over them. Warm cream paper, cocoa-brown ink and a coral-to-apricot glow carry the tone. It feels homely and personal, not corporate.",
+    "keyCharacteristics": [
+      "A fixed sky, cloud and hill scene behind frosted-glass surfaces",
+      "Coral-to-apricot gradient reserved for calls to action and accent text",
+      "Pill buttons and 24px cards that lift on hover with a bouncy overshoot",
+      "Quicksand headings over Nunito body, in warm brown rather than black",
+      "Light and dark themes of equal standing"
+    ],
+    "rules": [
+      { "name": "The Gradient-Is-Action Rule", "body": "The coral-to-apricot gradient appears on buttons and the hero accent line only. It is never a background wash.", "section": "colors" },
+      { "name": "The Warm-Brown Rule", "body": "Text is never pure black or white; it stays cocoa in light theme and lantern cream in dark theme.", "section": "colors" },
+      { "name": "The Two-Family Rule", "body": "Quicksand for anything that names or acts, Nunito for anything that is read.", "section": "typography" },
+      { "name": "The Lift Rule", "body": "Interactive surfaces rise (translateY -2px to -8px) and gain a stronger shadow on hover; they never change size layout.", "section": "elevation" }
+    ],
+    "dos": [
+      "Do keep both themes intentional: night is a night meadow, not an inverted day.",
+      "Do keep the coral-to-apricot gradient on actions and the hero accent only.",
+      "Do use pills (9999px) for anything tappable and 24px for cards.",
+      "Do keep text in warm browns, never #000 or #FFF.",
+      "Do keep the skip link and visible focus on interactive elements."
+    ],
+    "donts": [
+      "Don't use sharp corners or hard black shadows.",
+      "Don't put gradient washes behind large areas or body text.",
+      "Don't animate layout properties; motion stays on transform and opacity.",
+      "Don't add corporate or competitive styling; the studio is small and personal."
+    ]
+  }
+}

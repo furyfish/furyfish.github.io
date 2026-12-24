@@ -7,30 +7,37 @@
     <title>Furyfish Studio - Cozy Indie Games</title>
     <meta name="description"
         content="Furyfish Studio crafts cozy, heartfelt indie games with dreamy art and gentle soundscapes. Explore our games on the App Store.">
+    <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🐟</text></svg>">
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://furyfish.github.io/">
+    <meta property="og:title" content="Furyfish Studio - Cozy Indie Games">
+    <meta property="og:description" content="Cozy, free-to-play games and apps from a tiny indie studio.">
+    <meta property="og:image" content="https://furyfish.github.io/assets/og.jpg">
+    <meta name="twitter:card" content="summary_large_image">
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Quicksand:wght@400;500;600;700&family=Nunito:wght@400;600;700;800&display=swap" rel="stylesheet">
-    <link rel="stylesheet" href="styles.css?v=2.0.0">
+    <link rel="stylesheet" href="styles.css?v=2.2.0">
 </head>
 
 <body>
     <!-- Accessibility Skip Link -->
-    <a href="#main-content" class="skip-link">Skip to main content</a>
+    <a href="#main-content" class="skip-link" data-i18n="skipLink">Skip to main content</a>
 
     <!-- Ghibli Background Elements -->
-    <div class="bg-sky"></div>
-    <div class="clouds">
+    <div class="bg-sky" aria-hidden="true"></div>
+    <div class="clouds" aria-hidden="true">
         <div class="cloud cloud-1"></div>
         <div class="cloud cloud-2"></div>
         <div class="cloud cloud-3"></div>
         <div class="cloud cloud-4"></div>
     </div>
-    <div class="hills">
+    <div class="hills" aria-hidden="true">
         <div class="hill hill-far"></div>
         <div class="hill hill-mid"></div>
         <div class="hill hill-near"></div>
     </div>
-    <div class="floating-particles" id="particles"></div>
+    <div class="floating-particles" id="particles" aria-hidden="true"></div>
 
     <div class="container">
         <!-- Navigation -->
@@ -49,17 +56,17 @@
 
             <div class="nav-controls">
                 <!-- Theme Toggle -->
-                <button class="theme-toggle" id="theme-toggle" aria-label="Toggle theme">
-                    <span class="theme-icon-sun">☀️</span>
-                    <span class="theme-icon-moon">🌙</span>
+                <button class="theme-toggle" type="button" id="theme-toggle" data-i18n-aria="themeToggle" aria-label="Dark mode">
+                    <span class="theme-icon-sun" aria-hidden="true">☀️</span>
+                    <span class="theme-icon-moon" aria-hidden="true">🌙</span>
                     <div class="theme-toggle-dot"></div>
                 </button>
 
                 <!-- Language Switcher -->
                 <div class="lang-switcher">
-                    <button class="lang-btn active" data-lang="en">EN</button>
-                    <button class="lang-btn" data-lang="de">DE</button>
-                    <button class="lang-btn" data-lang="vi">VI</button>
+                    <button type="button" class="lang-btn active" data-lang="en">EN</button>
+                    <button type="button" class="lang-btn" data-lang="de">DE</button>
+                    <button type="button" class="lang-btn" data-lang="vi">VI</button>
                 </div>
             </div>
         </nav>
@@ -82,8 +89,10 @@
                         <a href="#games" class="btn-primary" data-i18n="heroCtaGames">🎮 Our Games</a>
                         <a href="#contact" class="btn-secondary" data-i18n="heroCtaContact">💌 Say Hello</a>
                     </div>
+                    <!-- One-tap App Store links, filled from games.json -->
+                    <ul class="hero-apps" id="hero-apps"></ul>
                 </div>
-                <div class="hero-art">
+                <div class="hero-art" aria-hidden="true">
                     <div class="hero-fish-scene">
                         <span class="fish-main">🐟</span>
                         <span class="bubble b1">°</span>
@@ -163,29 +172,29 @@
     </div>
 
     <!-- Game Detail Modal -->
-    <div class="modal-overlay" id="project-modal" role="dialog" aria-modal="true" aria-labelledby="modal-project-title">
+    <dialog class="game-modal" id="project-modal" aria-labelledby="modal-project-title">
+        <button type="button" class="close-btn" id="modal-close" data-i18n-aria="close" aria-label="Close">×</button>
         <div class="modal-content">
-            <button class="close-btn" id="modal-close" aria-label="Close modal">×</button>
             <div class="modal-body">
-                <img src="" alt="Game Screenshot" class="modal-hero-image" id="modal-image">
+                <img src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" alt="" class="modal-hero-image" id="modal-image">
                 <div class="modal-header-info">
-                    <h2 class="modal-title" id="modal-project-title">Game Name</h2>
+                    <h2 class="modal-title" id="modal-project-title"></h2>
                     <div class="modal-tech-list" id="modal-tech"></div>
                 </div>
                 <div>
-                    <h4 class="modal-section-title">Overview</h4>
+                    <h3 class="modal-section-title" data-i18n="overview">Overview</h3>
                     <p class="modal-text" id="modal-desc"></p>
                 </div>
                 <div>
-                    <h4 class="modal-section-title">Highlights</h4>
+                    <h3 class="modal-section-title" data-i18n="highlights">Highlights</h3>
                     <ul class="modal-features-list" id="modal-features"></ul>
                 </div>
                 <div class="modal-links" id="modal-links-container"></div>
             </div>
         </div>
-    </div>
+    </dialog>
 
-    <script src="main.js?v=2.1.0"></script>
+    <script src="main.js?v=2.2.0"></script>
 </body>
 
 </html>
