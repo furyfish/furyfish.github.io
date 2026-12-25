@@ -4,16 +4,38 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Furyfish Studio - Cozy Indie Games</title>
+    <title>Furyfish Studio - Free iPhone Games &amp; Apps</title>
     <meta name="description"
-        content="Furyfish Studio crafts cozy, heartfelt indie games with dreamy art and gentle soundscapes. Explore our games on the App Store.">
+        content="Free iPhone games and apps from a tiny indie studio: Doodle Chef, Ant Smash, Emo Kat, Toy-Box Royale, and Mein Pass for the German citizenship test.">
+    <link rel="canonical" href="https://furyfish.github.io/">
     <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🐟</text></svg>">
     <meta property="og:type" content="website">
     <meta property="og:url" content="https://furyfish.github.io/">
-    <meta property="og:title" content="Furyfish Studio - Cozy Indie Games">
-    <meta property="og:description" content="Cozy, free-to-play games and apps from a tiny indie studio.">
+    <meta property="og:title" content="Furyfish Studio - Free iPhone Games &amp; Apps">
+    <meta property="og:description" content="Free iPhone games and apps from a tiny indie studio.">
     <meta property="og:image" content="https://furyfish.github.io/assets/og.jpg">
     <meta name="twitter:card" content="summary_large_image">
+    <script type="application/ld+json">
+    {
+        "@context": "https://schema.org",
+        "@graph": [
+            {
+                "@type": "Organization",
+                "@id": "https://furyfish.github.io/#org",
+                "name": "Furyfish Studio",
+                "url": "https://furyfish.github.io/",
+                "email": "furyfish.studio@gmail.com",
+                "sameAs": ["https://apps.apple.com/developer/id1871483749"]
+            },
+            {
+                "@type": "WebSite",
+                "name": "Furyfish Studio",
+                "url": "https://furyfish.github.io/",
+                "publisher": { "@id": "https://furyfish.github.io/#org" }
+            }
+        ]
+    }
+    </script>
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Quicksand:wght@400;500;600;700&family=Nunito:wght@400;600;700;800&display=swap" rel="stylesheet">
@@ -90,7 +112,27 @@
                         <a href="#contact" class="btn-secondary" data-i18n="heroCtaContact">💌 Say Hello</a>
                     </div>
                     <!-- One-tap App Store links, filled from games.json -->
-                    <ul class="hero-apps" id="hero-apps"></ul>
+                    <ul class="hero-apps" id="hero-apps"><!-- apps:start -->
+        <li><a href="https://apps.apple.com/app/doodle-chef/id6773718699" target="_blank" rel="noopener noreferrer" aria-label="Doodle Chef: Draw &#38; Cook – App Store">
+            <img src="https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/81/5a/9c/815a9cbc-c15e-6ed5-8afa-72c1a69cd7c7/AppIcon-0-0-1x_U007epad-0-1-85-220.png/512x512bb.jpg" alt="" width="56" height="56">
+            <span>Doodle Chef</span>
+        </a></li>
+        <li><a href="https://apps.apple.com/app/ant-smash-bug-smasher/id6758212034" target="_blank" rel="noopener noreferrer" aria-label="Ant Smash: Bug Smasher – App Store">
+            <img src="https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/43/2b/5a/432b5a54-57aa-b5f7-3540-e7b146bdd5c7/AppIcon-0-0-1x_U007epad-0-1-0-85-220.png/512x512bb.jpg" alt="" width="56" height="56">
+            <span>Ant Smash</span>
+        </a></li>
+        <li><a href="https://apps.apple.com/app/emo-kat/id6758240079" target="_blank" rel="noopener noreferrer" aria-label="Emo Kat – App Store">
+            <img src="https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/25/84/8a/25848a50-9cd1-f952-65d7-42bc911380c5/AppIcon-0-0-1x_U007epad-0-1-85-220.png/512x512bb.jpg" alt="" width="56" height="56">
+            <span>Emo Kat</span>
+        </a></li>
+        <li><a href="https://apps.apple.com/app/toy-box-royale/id6842925344" target="_blank" rel="noopener noreferrer" aria-label="Toy-Box Royale – App Store">
+            <img src="https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/1e/3a/15/1e3a15f8-4bc8-a7eb-2883-a3a27be7745d/AppIcon-0-0-1x_U007epad-0-11-0-85-220.png/512x512bb.jpg" alt="" width="56" height="56">
+            <span>Toy-Box Royale</span>
+        </a></li>
+        <li><a href="https://apps.apple.com/app/mein-pass-german-citizenship/id6763868677" target="_blank" rel="noopener noreferrer" aria-label="Mein Pass: German Citizenship – App Store">
+            <img src="https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/f6/59/5a/f6595a66-232a-294d-855c-04224db0a737/AppIcon-0-0-1x_U007epad-0-1-85-220.png/512x512bb.jpg" alt="" width="56" height="56">
+            <span>Mein Pass</span>
+        </a></li><!-- apps:end --></ul>
                 </div>
                 <div class="hero-art" aria-hidden="true">
                     <div class="hero-fish-scene">
@@ -114,7 +156,88 @@
                 </div>
 
                 <div class="games-grid" id="games-grid">
-                    <!-- Games loaded dynamically from games.json -->
+                    <!-- For search engines and visitors without JavaScript. Written by `node check.js --fix`, main.js re-renders it. -->
+                    <!-- games:start -->
+        <article class="game-card" data-project-id="6773718699">
+            <div class="game-card-media">
+                <img src="assets/doodle_chef.png" alt="" class="game-card-art" width="800" height="800" loading="lazy">
+            </div>
+            <div class="game-card-info">
+                <div class="game-card-tags"><span class="game-tag">Games</span><span class="game-tag">Casual</span><span class="game-tag">Puzzle</span></div>
+                <h3 class="game-card-title"><button type="button" class="card-open" aria-haspopup="dialog">Doodle Chef: Draw &#38; Cook</button></h3>
+                <p class="game-card-subtitle">Draw food, the game cooks it</p>
+                <div class="game-card-footer">
+                    <span class="game-price">Free</span>
+                    <a href="https://apps.apple.com/app/doodle-chef/id6773718699" target="_blank" rel="noopener noreferrer" class="game-store-btn" onclick="event.stopPropagation();">
+                        App Store ↗
+                    </a>
+                </div>
+            </div>
+        </article>
+        <article class="game-card" data-project-id="6758212034">
+            <div class="game-card-media">
+                <img src="assets/ant_smash.webp" alt="" class="game-card-art" width="800" height="800" loading="lazy">
+            </div>
+            <div class="game-card-info">
+                <div class="game-card-tags"><span class="game-tag">Games</span><span class="game-tag">Action</span></div>
+                <h3 class="game-card-title"><button type="button" class="card-open" aria-haspopup="dialog">Ant Smash: Bug Smasher</button></h3>
+                <p class="game-card-subtitle">Fun tapping game</p>
+                <div class="game-card-footer">
+                    <span class="game-price">Free</span>
+                    <a href="https://apps.apple.com/app/ant-smash-bug-smasher/id6758212034" target="_blank" rel="noopener noreferrer" class="game-store-btn" onclick="event.stopPropagation();">
+                        App Store ↗
+                    </a>
+                </div>
+            </div>
+        </article>
+        <article class="game-card" data-project-id="6758240079">
+            <div class="game-card-media">
+                <img src="assets/emo_kat.webp" alt="" class="game-card-art" width="800" height="800" loading="lazy">
+            </div>
+            <div class="game-card-info">
+                <div class="game-card-tags"><span class="game-tag">Games</span><span class="game-tag">Family</span><span class="game-tag">Simulation</span></div>
+                <h3 class="game-card-title"><button type="button" class="card-open" aria-haspopup="dialog">Emo Kat</button></h3>
+                <p class="game-card-subtitle">Smile, Talk &#38; Play with Cat</p>
+                <div class="game-card-footer">
+                    <span class="game-price">Free</span>
+                    <a href="https://apps.apple.com/app/emo-kat/id6758240079" target="_blank" rel="noopener noreferrer" class="game-store-btn" onclick="event.stopPropagation();">
+                        App Store ↗
+                    </a>
+                </div>
+            </div>
+        </article>
+        <article class="game-card" data-project-id="6842925344">
+            <div class="game-card-media">
+                <img src="assets/toy_box_royale.jpg" alt="" class="game-card-art" width="800" height="800" loading="lazy">
+            </div>
+            <div class="game-card-info">
+                <div class="game-card-tags"><span class="game-tag">Games</span><span class="game-tag">Action</span></div>
+                <h3 class="game-card-title"><button type="button" class="card-open" aria-haspopup="dialog">Toy-Box Royale</button></h3>
+                <p class="game-card-subtitle">Toy-Box Battle Royale 100</p>
+                <div class="game-card-footer">
+                    <span class="game-price">Free</span>
+                    <a href="https://apps.apple.com/app/toy-box-royale/id6842925344" target="_blank" rel="noopener noreferrer" class="game-store-btn" onclick="event.stopPropagation();">
+                        App Store ↗
+                    </a>
+                </div>
+            </div>
+        </article>
+        <article class="game-card" data-project-id="6763868677">
+            <div class="game-card-media">
+                <img src="assets/mein_pass.jpg" alt="" class="game-card-art" width="800" height="800" loading="lazy">
+            </div>
+            <div class="game-card-info">
+                <div class="game-card-tags"><span class="game-tag">Education</span><span class="game-tag">Reference</span></div>
+                <h3 class="game-card-title"><button type="button" class="card-open" aria-haspopup="dialog">Mein Pass: German Citizenship</button></h3>
+                <p class="game-card-subtitle">Leben in Deutschland Test</p>
+                <div class="game-card-footer">
+                    <span class="game-price">Free</span>
+                    <a href="https://apps.apple.com/app/mein-pass-german-citizenship/id6763868677" target="_blank" rel="noopener noreferrer" class="game-store-btn" onclick="event.stopPropagation();">
+                        App Store ↗
+                    </a>
+                </div>
+            </div>
+        </article><!-- games:end -->
                 </div>
             </section>
 
@@ -166,6 +289,7 @@
         <footer>
             <div class="footer-content">
                 <p data-i18n="footerText">© 2026 Furyfish Studio · Made with 💚 and lots of ☕</p>
+                <a href="thi-quoc-tich-duc/" lang="vi" hreflang="vi">Thi quốc tịch Đức: 33 câu hỏi</a>
                 <a href="privacy.html" data-i18n="navPrivacy">Privacy Policy</a>
             </div>
         </footer>
@@ -194,7 +318,7 @@
         </div>
     </dialog>
 
-    <script src="main.js?v=2.2.0"></script>
+    <script src="main.js?v=2.3.0"></script>
 </body>
 
 </html>

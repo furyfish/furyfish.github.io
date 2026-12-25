@@ -1,0 +1,11 @@
+# GitHub Pages: keep internal notes and scripts off the public site
+exclude:
+  - README.md
+  - MEMORY.md
+  - PRODUCT.md
+  - DESIGN.md
+  - check.js
+  - update_games.py
+  - brand/
+  - campaigns/
+  - unused_assets/

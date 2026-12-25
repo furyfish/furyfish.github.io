@@ -15,6 +15,9 @@ furyfish-studio/
 ├── main.js         # JavaScript (đa ngôn ngữ, load games)
 ├── games.json      # Danh sách game (dễ mở rộng)
 ├── assets/         # Thư mục chứa hình ảnh game
+├── thi-quoc-tich-duc/  # Trang 33 câu hỏi thi quốc tịch Đức (tiếng Việt)
+├── sitemap.xml     # Thêm trang mới vào đây
+├── _config.yml     # Các file không đưa lên website
 └── README.md       # Tài liệu
 ```
 
@@ -22,7 +25,7 @@ furyfish-studio/
 
 Chạy `python3 update_games.py`: script tự tìm app mới trên tài khoản App Store và cập nhật `games.json`.
 
-Sau đó, trong `main.js`, thêm ảnh và nội dung chi tiết (EN, DE, VI) vào `projectDetails` và chép danh sách mới vào `fallbackGames`. Cuối cùng chạy `node check.js` để kiểm tra không thiếu gì.
+Sau đó, trong `main.js`, thêm ảnh và nội dung chi tiết (EN, DE, VI) vào `projectDetails` và chép danh sách mới vào `fallbackGames`. Cuối cùng chạy `node check.js --fix`: lệnh này cập nhật danh sách game tĩnh trong `index.html` (cho Google đọc) và kiểm tra không thiếu gì.
 
 ## 🌍 Đa Ngôn Ngữ
 

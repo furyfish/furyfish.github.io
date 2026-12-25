@@ -1,6 +1,12 @@
 // Self-check: `node check.js`. Fails if a game or a language is missing something.
+// `node check.js --fix` first rewrites the static game list in index.html.
 const fs = require('fs'), vm = require('vm'), assert = require('assert');
-const page = { document: { addEventListener() {} } };
+const elements = {};
+const page = { document: {
+    addEventListener() {},
+    querySelectorAll: () => [],
+    getElementById: id => elements[id] ??= {},
+} };
 vm.runInNewContext(fs.readFileSync('main.js', 'utf8') + ';this.data = { translations, projectDetails, fallbackGames };', page);
 const { translations, projectDetails, fallbackGames } = page.data;
 const games = JSON.parse(fs.readFileSync('games.json', 'utf8'));
@@ -21,4 +27,14 @@ for (const game of games) {
         }
     }
 }
+
+// index.html carries the English game list, so crawlers that skip JavaScript still see it
+page.renderGames(games);
+const html = fs.readFileSync('index.html', 'utf8');
+const fresh = Object.entries({ apps: 'hero-apps', games: 'games-grid' }).reduce((text, [name, id]) =>
+    text.replace(new RegExp(`(<!-- ${name}:start -->)[^]*(<!-- ${name}:end -->)`), (_, start, end) => start + elements[id].innerHTML + end), html);
+if (process.argv.includes('--fix')) fs.writeFileSync('index.html', fresh);
+else assert(html === fresh, 'game list in index.html is out of date, run: node check.js --fix');
+for (const game of games) assert(fresh.includes(game.url), `${game.name}: not in index.html`);
+
 console.log(`OK: ${games.length} games, 3 languages`);

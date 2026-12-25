@@ -48,7 +48,7 @@ const translations = {
         close: "Close",
         themeToggle: "Dark mode",
         skipLink: "Skip to main content",
-        pageTitle: "Furyfish Studio - Cozy Indie Games",
+        pageTitle: "Furyfish Studio - Free iPhone Games & Apps",
         genres: {},
     },
     de: {
@@ -90,7 +90,7 @@ const translations = {
         close: "Schließen",
         themeToggle: "Dunkles Design",
         skipLink: "Zum Inhalt springen",
-        pageTitle: "Furyfish Studio – Gemütliche Indie-Spiele",
+        pageTitle: "Furyfish Studio – Kostenlose iPhone-Spiele & Apps",
         genres: { Games: "Spiele", Casual: "Gelegenheitsspiel", Action: "Action", Family: "Familie", Simulation: "Simulation", Puzzle: "Puzzle", Education: "Bildung", Reference: "Nachschlagen" },
     },
     vi: {
@@ -132,7 +132,7 @@ const translations = {
         close: "Đóng",
         themeToggle: "Giao diện tối",
         skipLink: "Bỏ qua đến nội dung chính",
-        pageTitle: "Furyfish Studio - Game Indie Ấm Áp",
+        pageTitle: "Furyfish Studio - Game Và App iPhone Miễn Phí",
         genres: { Games: "Trò chơi", Casual: "Phổ thông", Action: "Hành động", Family: "Gia đình", Simulation: "Mô phỏng", Puzzle: "Giải đố", Education: "Giáo dục", Reference: "Tra cứu" },
     }
 };
@@ -311,7 +311,7 @@ const projectDetails = {
             desc: "Mein Pass prepares you for the German naturalization test \"Leben in Deutschland\", with all exam questions free. It is an independent study app and is not affiliated with BAMF or any government authority.",
             features: [
                 "All 310 exam questions: 300 general plus 10 for your federal state",
-                "Questions and detailed explanations in German, Vietnamese and English",
+                "German questions with translations and explanations in Vietnamese and English",
                 "Exam simulation with 33 questions, just like the real test",
                 "Learn offline, with no account or sign-in required"
             ],
@@ -323,7 +323,7 @@ const projectDetails = {
             desc: "Mein Pass bereitet dich auf den Einbürgerungstest „Leben in Deutschland“ vor, mit allen Prüfungsfragen kostenlos. Mein Pass ist eine unabhängige Lern-App und nicht mit dem BAMF oder einer Behörde verbunden.",
             features: [
                 "Alle 310 Prüfungsfragen: 300 allgemeine plus 10 für dein Bundesland",
-                "Fragen und ausführliche Erklärungen auf Deutsch, Vietnamesisch und Englisch",
+                "Deutsche Fragen mit Übersetzung und Erklärungen auf Vietnamesisch und Englisch",
                 "Prüfungssimulation mit 33 Fragen wie im echten Test",
                 "Offline lernen ohne Registrierung oder Anmeldung"
             ],
@@ -335,10 +335,11 @@ const projectDetails = {
             desc: "Mein Pass giúp bạn ôn thi nhập quốc tịch Đức \"Leben in Deutschland\" với toàn bộ câu hỏi miễn phí. Đây là ứng dụng học tập độc lập, không liên kết với BAMF hay bất kỳ cơ quan nhà nước nào.",
             features: [
                 "Đủ 310 câu hỏi thi: 300 câu chung và 10 câu theo bang của bạn",
-                "Câu hỏi và giải thích chi tiết bằng tiếng Đức, Việt và Anh",
+                "Câu hỏi tiếng Đức, có bản dịch và giải thích bằng tiếng Việt và tiếng Anh",
                 "Thi thử 33 câu như bài thi thật",
                 "Học offline, không cần tài khoản hay đăng nhập"
             ],
+            guide: { url: "thi-quoc-tich-duc/", label: "Thử 33 câu ngay" },
             techs: ["SwiftUI", "Offline", "iOS", "iPad"],
         }
     }
@@ -591,7 +592,8 @@ function openProjectModal(id) {
     document.getElementById('modal-features').innerHTML = text.features
         .map(f => `<li>${f}</li>`).join('');
     document.getElementById('modal-links-container').innerHTML =
-        `<a href="${esc(game.url)}" ${storeLink} class="btn-primary">App Store ↗</a>`;
+        `<a href="${esc(game.url)}" ${storeLink} class="btn-primary">App Store ↗</a>`
+        + (text.guide ? `<a href="${text.guide.url}" class="btn-secondary">${text.guide.label}</a>` : '');
 
     modal.showModal();
     modal.querySelector('.modal-content').scrollTop = 0;
