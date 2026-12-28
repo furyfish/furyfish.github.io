@@ -1,7 +1,7 @@
 [
     {
         "id": "6773718699",
-        "name": "Doodle Chef: Draw & Cook",
+        "name": "Doodle Chef: Draw & Cook Game",
         "genres": [
             "Games",
             "Casual",
@@ -9,9 +9,23 @@
             "Education"
         ],
         "price": 0.0,
-        "image": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/81/5a/9c/815a9cbc-c15e-6ed5-8afa-72c1a69cd7c7/AppIcon-0-0-1x_U007epad-0-1-85-220.png/512x512bb.jpg",
+        "image": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/01/54/75/015475e4-5369-6f38-c622-f8bdde81c8ae/AppIcon-0-0-1x_U007epad-0-1-85-220.png/512x512bb.jpg",
         "url": "https://apps.apple.com/app/doodle-chef/id6773718699",
         "subtitle": "Draw food, the game cooks it"
+    },
+    {
+        "id": "6850585100",
+        "name": "Coral Smash: Brick Breaker",
+        "genres": [
+            "Games",
+            "Entertainment",
+            "Casual",
+            "Action"
+        ],
+        "price": 0.0,
+        "image": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/8b/43/49/8b434938-0157-d119-b4d5-b756ac8b5768/AppIcon-0-0-1x_U007epad-0-1-85-220.png/512x512bb.jpg",
+        "url": "https://apps.apple.com/app/coral-smash-brick-breaker/id6850585100",
+        "subtitle": "Satisfying ball & paddle game"
     },
     {
         "id": "6758212034",
@@ -21,9 +35,9 @@
             "Action"
         ],
         "price": 0.0,
-        "image": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/43/2b/5a/432b5a54-57aa-b5f7-3540-e7b146bdd5c7/AppIcon-0-0-1x_U007epad-0-1-0-85-220.png/512x512bb.jpg",
+        "image": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/22/f7/34/22f73496-f869-bde5-7279-8ba78182249b/AppIcon-0-0-1x_U007epad-0-1-85-220.png/512x512bb.jpg",
         "url": "https://apps.apple.com/app/ant-smash-bug-smasher/id6758212034",
-        "subtitle": "Fun tapping game"
+        "subtitle": "Tap the ants, save the cake"
     },
     {
         "id": "6758240079",

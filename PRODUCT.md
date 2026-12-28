@@ -22,7 +22,7 @@ Games are listed in `games.json` and rendered by `main.js`. `update_games.py` fi
 - Static site on GitHub Pages: plain HTML/CSS/JS, no build step.
 - Languages: EN, DE, VI, with translations in `main.js` and a language switcher. Chinese (ZH) was removed.
 - Light and dark themes with a toggle.
-- Current games: Doodle Chef (AI-powered drawing kitchen), Ant Smash: Bug Smasher, Emo Kat (camera/face tracking), Toy-Box Royale (online battle royale). Current app: Mein Pass (German citizenship test prep).
+- Current games: Doodle Chef (AI-powered drawing kitchen), Coral Smash (brick breaker), Ant Smash: Bug Smasher, Emo Kat (camera/face tracking), Toy-Box Royale (online battle royale). Current app: Mein Pass (German citizenship test prep).
 - `privacy.html` and `app-ads.txt` must stay, and the privacy page must keep covering Emo Kat's camera/face tracking.
 - README and MEMORY.md are written in Vietnamese.
 
@@ -30,7 +30,7 @@ Games are listed in `games.json` and rendered by `main.js`. `update_games.py` fi
 The name "Furyfish Studio" and the fish identity stay as they are.
 
 ## Evidence on Hand
-- Four games and one app with App Store URLs and icons in `games.json`; illustrations in `assets/` (`ant_smash.png`, `doodle_chef.png`, `emo_kat.png`, `toy_box_royale.jpg`, `mein_pass.jpg`).
+- Five games and one app with App Store URLs and icons in `games.json`; illustrations in `assets/` (`doodle_chef.webp`, `coral_smash.webp`, `ant_smash.webp`, `emo_kat.webp`, `toy_box_royale.jpg`, `mein_pass.jpg`).
 - Not on hand, so future work must not invent them: testimonials, download counts, ratings, press, team bios. The "Games & Apps on App Store" stat is counted from `games.json`.
 
 ## Product Principles

@@ -49,6 +49,24 @@ const translations = {
         themeToggle: "Dark mode",
         skipLink: "Skip to main content",
         pageTitle: "Furyfish Studio - Free iPhone Games & Apps",
+        // Promo page (promo.html); the images live in assets/promo/<name>-<lang>.jpg
+        navPromo: "Promo",
+        promoPageTitle: "6 Free iPhone Challenges - Furyfish Studio",
+        promoTitle: "Six little challenges. How many can you beat?",
+        promoIntro: "Read the dare, see how it works in the picture, then try it on your iPhone or iPad.",
+        promoCta: "Try it free on the App Store",
+        promoDoodle: "Draw a carrot and let Bo the bear guess what it is. Are your drawings good enough for Bo to recognize?",
+        promoCoral: "One ball, up to 888 bricks. Shoot it through a small gap, let it bounce around inside, and see if you can break them all.",
+        promoAnt: "Ants are sneaking off with your cake, so tap fast to squash them. The giant one can even wear your best friend's face: would you still hit it?",
+        promoEmo: "Can you look at this cat for 5 seconds without smiling? It watches your face through the camera, so it knows if you cheat.",
+        promoToy: "100 players enter, only one is left at the end. What place would you finish in?",
+        promoPass: "Get 17 of 33 questions right and you pass the German citizenship test. How many would you get today?",
+        promoDoodleAlt: "Doodle Chef: you draw it, can Bo the bear guess it? Pick a dish, draw what it needs, then see if Bo got it right.",
+        promoCoralAlt: "Coral Smash: sneak 1 ball inside, can it break 888 bricks? Shoot at the gap in the wall, one ball becomes three, let them bounce and break it all.",
+        promoAntAlt: "Ant Smash: ants want your cake, can you stop them? Tap ants before they steal it, face a giant ant every fifth wave, and put a friend's face on it.",
+        promoEmoAlt: "Emo Kat: this cat is watching you, 5 seconds, no smile? Stare at the cat, say anything and it copies you, blow at the phone for bubbles.",
+        promoToyAlt: "Toy-Box Royale: grab a weapon, face 99 rivals, will you be the last one? Play real people or bots, find weapons and supplies, last one standing wins.",
+        promoPassAlt: "Mein Pass: German citizenship test, can you get 17 of 33 right? Real questions with translations, a 33-question mock test, and a list of what you got wrong.",
         genres: {},
     },
     de: {
@@ -91,7 +109,25 @@ const translations = {
         themeToggle: "Dunkles Design",
         skipLink: "Zum Inhalt springen",
         pageTitle: "Furyfish Studio – Kostenlose iPhone-Spiele & Apps",
-        genres: { Games: "Spiele", Casual: "Gelegenheitsspiel", Action: "Action", Family: "Familie", Simulation: "Simulation", Puzzle: "Puzzle", Education: "Bildung", Reference: "Nachschlagen" },
+        // Promo page (promo.html); the images live in assets/promo/<name>-<lang>.jpg
+        navPromo: "Promo",
+        promoPageTitle: "6 kostenlose Herausforderungen fürs iPhone - Furyfish Studio",
+        promoTitle: "Sechs kleine Herausforderungen. Wie viele schaffst du?",
+        promoIntro: "Lies die Aufgabe, sieh dir im Bild an, wie es geht, und probier es auf iPhone oder iPad aus.",
+        promoCta: "Kostenlos im App Store testen",
+        promoDoodle: "Male eine Karotte und lass Bär Bo raten, was es ist. Malst du gut genug, dass Bo es erkennt?",
+        promoCoral: "Ein Ball, bis zu 888 Steine. Schieß ihn durch eine kleine Lücke, lass ihn drinnen abprallen und schau, ob du alle zerbrichst.",
+        promoAnt: "Ameisen klauen deinen Kuchen, also tippe schnell und erwische sie. Die Riesenameise kann sogar das Gesicht deines besten Freundes tragen: Haust du trotzdem drauf?",
+        promoEmo: "Kannst du diese Katze 5 Sekunden lang ansehen, ohne zu lächeln? Sie sieht dein Gesicht über die Kamera und merkt, wenn du schummelst.",
+        promoToy: "100 Spieler gehen rein, nur einer bleibt übrig. Auf welchem Platz würdest du landen?",
+        promoPass: "Mit 17 von 33 richtigen Antworten bestehst du den Einbürgerungstest. Wie viele würdest du heute schaffen?",
+        promoDoodleAlt: "Doodle Chef: Du malst, errät Bär Bo, was es ist? Gericht aussuchen, malen, was hineingehört, und sehen, ob Bo richtig rät.",
+        promoCoralAlt: "Coral Smash: 1 Ball durch die Lücke, fallen alle 888 Steine? Auf die Lücke zielen, aus einem Ball werden drei, abprallen lassen, bis alles bricht.",
+        promoAntAlt: "Ant Smash: Ameisen klauen deinen Kuchen, bist du schneller? Tippe, bevor sie ihn klauen, jede fünfte Welle kommt eine Riesenameise, und du kannst ihr das Gesicht eines Freundes geben.",
+        promoEmoAlt: "Emo Kat: Die Katze sieht dich an, kannst du 5 Sekunden ernst bleiben? Die Katze ernst ansehen, etwas sagen und sie plappert nach, ins Handy pusten für Seifenblasen.",
+        promoToyAlt: "Toy-Box Royale: Waffe suchen, 99 Gegner, bleibst du als Letzter? Gegen echte Leute oder Bots spielen, Waffen und Vorräte finden, wer übrig bleibt, gewinnt.",
+        promoPassAlt: "Mein Pass: Einbürgerungstest, schaffst du 17 von 33 Fragen? Echte Fragen mit Übersetzung, ein Probetest mit 33 Fragen und ein Überblick, was falsch war.",
+        genres: { Games: "Spiele", Casual: "Gelegenheitsspiel", Action: "Action", Family: "Familie", Simulation: "Simulation", Puzzle: "Puzzle", Education: "Bildung", Entertainment: "Unterhaltung", Reference: "Nachschlagen" },
     },
     vi: {
         navGames: "Trò Chơi",
@@ -133,7 +169,25 @@ const translations = {
         themeToggle: "Giao diện tối",
         skipLink: "Bỏ qua đến nội dung chính",
         pageTitle: "Furyfish Studio - Game Và App iPhone Miễn Phí",
-        genres: { Games: "Trò chơi", Casual: "Phổ thông", Action: "Hành động", Family: "Gia đình", Simulation: "Mô phỏng", Puzzle: "Giải đố", Education: "Giáo dục", Reference: "Tra cứu" },
+        // Promo page (promo.html); the images live in assets/promo/<name>-<lang>.jpg
+        navPromo: "Promo",
+        promoPageTitle: "6 Thử Thách Miễn Phí Trên iPhone - Furyfish Studio",
+        promoTitle: "Sáu thử thách nhỏ. Bạn qua được mấy cái?",
+        promoIntro: "Đọc lời thách, xem hình để biết cách chơi, rồi thử ngay trên iPhone hoặc iPad.",
+        promoCta: "Thử miễn phí trên App Store",
+        promoDoodle: "Thử vẽ một củ cà rốt để gấu Bo đoán xem bạn vẽ hình gì. Xem bạn vẽ có giống không nào!",
+        promoCoral: "Một quả bóng, có màn tới 888 viên gạch. Bắn bóng lọt qua khe nhỏ cho nó nảy bên trong, xem bạn phá hết nổi không?",
+        promoAnt: "Đàn kiến đang tha miếng bánh kem của bạn đi, chạm thật nhanh để đập chúng. Con khổng lồ còn mang được cả mặt đứa bạn thân, bạn có nỡ đập không?",
+        promoEmo: "Bạn nhìn con mèo này 5 giây mà không cười được không? Nó nhìn mặt bạn qua camera, nên cười trộm là nó biết ngay.",
+        promoToy: "100 người cùng vào một trận, chỉ một người trụ lại cuối cùng. Đố bạn đứng được hạng mấy?",
+        promoPass: "Trả lời đúng 17 trên 33 câu là đậu bài thi quốc tịch Đức. Thử xem hôm nay bạn đúng được mấy câu?",
+        promoDoodleAlt: "Doodle Chef: bạn vẽ, đố gấu Bo đoán ra. Chọn món muốn nấu, vẽ thứ cần để nấu, xem Bo đoán đúng chưa.",
+        promoCoralAlt: "Coral Smash: bắn 1 bóng lọt khe, phá nổi 888 viên gạch không? Bắn vào khe hở, lọt vào thì 1 bóng thành 3, bóng nảy làm gạch vỡ hàng loạt.",
+        promoAntAlt: "Ant Smash: kiến kéo tới trộm bánh, bạn đập kịp không? Đập trước khi mất bánh, cứ 5 đợt có 1 con khổng lồ, dán được mặt bạn bè lên nó.",
+        promoEmoAlt: "Emo Kat: mèo nhìn bạn 5 giây, nhịn cười nổi không? Nhìn mèo mà đừng cười, nói gì mèo cũng nhại lại, thổi vào máy ra bong bóng.",
+        promoToyAlt: "Toy-Box Royale: nhặt súng, đấu 99 đối thủ, trụ được tới cuối không? Đấu với người thật hoặc máy, tìm súng và đồ tiếp tế, người cuối cùng là thắng.",
+        promoPassAlt: "Mein Pass: thi quốc tịch Đức, trả lời đúng nổi 17 trên 33 câu? Câu hỏi thật có bản dịch, thi thử 33 câu, xem mình sai câu nào.",
+        genres: { Games: "Trò chơi", Casual: "Phổ thông", Action: "Hành động", Family: "Gia đình", Simulation: "Mô phỏng", Puzzle: "Giải đố", Education: "Giáo dục", Entertainment: "Giải trí", Reference: "Tra cứu" },
     }
 };
 
@@ -142,84 +196,135 @@ const translations = {
 // ============================================================================
 const projectDetails = {
     "6773718699": {
-        image: "assets/doodle_chef.png",
+        image: "assets/doodle_chef.webp",
         en: {
-            title: "Doodle Chef: Draw & Cook",
+            title: "Doodle Chef: Draw & Cook Game",
             subtitle: "Draw food, the game cooks it",
-            desc: "A cozy cooking game where you draw every ingredient yourself. Pick a dish, draw the egg, the onion, the carrot, and watch the meal come together. Finish a dish and a new sticker joins your collection.",
+            desc: "A cozy cooking game where you draw every ingredient yourself. Pick a dish, draw the egg, the onion, the carrot, and watch your own drawings turn into a meal.",
             features: [
                 "Draw 21 everyday foods, from apples and bananas to fish and crab",
-                "Cook 8 dishes, from Egg Fried Rice to Pizza and Lobster Dinner",
-                "Drawings are recognized on your device and never leave it",
-                "Free to play, with ads. No subscriptions or in-app purchases",
-                "Play in English or Vietnamese"
+                "Cook 16 dishes, from Egg Fried Rice and Pizza to Crab Soup",
+                "Watch your drawing fill with color, then toss, simmer or bake it",
+                "Earn up to 3 stars, collect stickers and share your artwork",
+                "Relax mode lets you draw with no timer",
+                "Drawings are recognized on your device. Free to play, with ads"
             ],
-            techs: ["Unity", "AI Drawing Recognition", "iOS", "iPad"]
+            techs: ["Swift", "AI Drawing Recognition", "iOS", "iPad"]
         },
         de: {
-            title: "Doodle Chef: Draw & Cook",
+            title: "Doodle Chef: Draw & Cook Game",
             subtitle: "Zeichne Essen, das Spiel kocht es",
-            desc: "Ein gemütliches Kochspiel, in dem du jede Zutat selbst zeichnest. Wähle ein Gericht, zeichne das Ei, die Zwiebel, die Karotte und sieh zu, wie das Essen entsteht. Für jedes fertige Gericht bekommst du einen neuen Sticker.",
+            desc: "Ein gemütliches Kochspiel, in dem du jede Zutat selbst zeichnest. Wähle ein Gericht, zeichne das Ei, die Zwiebel, die Karotte und sieh zu, wie aus deinen Zeichnungen ein Essen wird.",
             features: [
                 "Zeichne 21 alltägliche Lebensmittel, von Apfel und Banane bis Fisch und Krabbe",
-                "Koche 8 Gerichte, vom Eierreis bis zur Pizza und zum Hummer-Dinner",
-                "Zeichnungen werden auf deinem Gerät erkannt und verlassen es nie",
-                "Kostenlos spielbar, mit Werbung. Keine Abos, keine In-App-Käufe",
-                "Spielbar auf Englisch oder Vietnamesisch"
+                "Koche 16 Gerichte, von Eierreis und Pizza bis zur Krabbensuppe",
+                "Deine Zeichnung bekommt Farbe und wird dann gebraten, gekocht oder gebacken",
+                "Hol dir bis zu 3 Sterne, sammle Sticker und teile deine Bilder",
+                "Im Relax-Modus zeichnest du ohne Zeitlimit",
+                "Zeichnungen werden auf deinem Gerät erkannt. Kostenlos, mit Werbung"
             ],
-            techs: ["Unity", "KI-Zeichenerkennung", "iOS", "iPad"]
+            techs: ["Swift", "KI-Zeichenerkennung", "iOS", "iPad"]
         },
         vi: {
-            title: "Doodle Chef: Draw & Cook",
-            subtitle: "Vẽ món ăn, game nấu cho bạn",
-            desc: "Game nấu ăn ấm cúng, nơi bạn tự vẽ từng nguyên liệu. Chọn một món, vẽ quả trứng, củ hành, củ cà rốt và xem bữa ăn dần hoàn thành. Nấu xong mỗi món, bạn được thêm một sticker vào bộ sưu tập.",
+            title: "Doodle Chef: Vẽ Món Ăn",
+            subtitle: "Vẽ nguyên liệu, nấu món ăn",
+            desc: "Game nấu ăn nhẹ nhàng, nơi bạn tự vẽ từng nguyên liệu. Chọn một món, vẽ quả trứng, củ hành, củ cà rốt rồi xem chính nét vẽ của mình thành món ăn.",
             features: [
                 "Vẽ 21 loại thực phẩm quen thuộc, từ táo, chuối đến cá, cua",
-                "Nấu 8 món, từ cơm chiên trứng đến pizza và tôm hùm",
-                "Hình vẽ được nhận diện ngay trên máy và không rời thiết bị",
-                "Miễn phí, có quảng cáo. Không thuê bao, không mua trong ứng dụng",
-                "Chơi bằng tiếng Anh hoặc tiếng Việt"
+                "Nấu 16 món, từ cơm chiên trứng, pizza đến súp cua",
+                "Hình vẽ được tô màu, rồi đem xào, nấu súp hoặc nướng",
+                "Đạt tới 3 sao, sưu tập sticker và chia sẻ tranh của bạn",
+                "Chế độ thư giãn: vẽ không tính giờ",
+                "Hình vẽ được nhận diện ngay trên máy. Miễn phí, có quảng cáo"
             ],
-            techs: ["Unity", "Nhận dạng AI", "iOS", "iPad"]
+            techs: ["Swift", "Nhận dạng AI", "iOS", "iPad"]
+        }
+    },
+    "6850585100": {
+        image: "assets/coral_smash.webp",
+        en: {
+            title: "Coral Smash: Brick Breaker",
+            subtitle: "Satisfying ball & paddle game",
+            desc: "A brick breaker with a twist: every reef is sealed in stone. Aim your ball through a glowing gate, get inside, and let it bounce until the coral is gone.",
+            features: [
+                "Your first breach splits every ball into three",
+                "Urchins explode in chain reactions, and chains score up to 8x points",
+                "999 levels in a new random order every run",
+                "Five power-ups, from Triple Shot to Pierce",
+                "One finger, no timer, works offline",
+                "Free, with ads. No ads while the ball is in play"
+            ],
+            techs: ["Swift", "SpriteKit", "iOS", "iPad"]
+        },
+        de: {
+            title: "Coral Smash: Block Breaker",
+            subtitle: "Entspanntes Ballspiel offline",
+            desc: "Fels umschließt jedes Riff. Bring den Ball durch eine leuchtende Lücke und lass ihn drinnen abprallen, bis alle Korallen zerstört sind.",
+            features: [
+                "Beim Durchbruch teilt sich jeder Ball in drei",
+                "Seeigel explodieren in Kettenreaktionen, Ketten bringen bis zu 8-fache Punkte",
+                "999 Level, jede Runde in neuer Reihenfolge",
+                "Fünf Power-ups, zum Beispiel drei Extrabälle",
+                "Ein Finger, keine Uhr, offline spielbar",
+                "Kostenlos, mit Werbung. Keine Werbung, solange der Ball im Spiel ist"
+            ],
+            techs: ["Swift", "SpriteKit", "iOS", "iPad"]
+        },
+        vi: {
+            title: "Coral Smash: Phá Gạch San Hô",
+            subtitle: "Game bắn bóng thư giãn offline",
+            desc: "Game phá gạch có một điểm khác: mỗi rạn san hô đều được đá bọc kín. Bạn phải bắn bóng lọt qua khe sáng, vào trong, rồi để bóng nảy cho đến khi sạch san hô.",
+            features: [
+                "Lọt vào lần đầu, mọi bóng tách thành 3",
+                "Nhím biển nổ dây chuyền, phá liên tục được nhân điểm tới x8",
+                "999 màn, mỗi lượt chơi một thứ tự mới",
+                "5 loại quà, như bắn thêm 3 bóng hay bóng xuyên san hô",
+                "Chơi bằng một ngón tay, không tính giờ, không cần mạng",
+                "Miễn phí, có quảng cáo. Không có quảng cáo khi bóng đang chơi"
+            ],
+            techs: ["Swift", "SpriteKit", "iOS", "iPad"]
         }
     },
     "6758212034": {
         image: "assets/ant_smash.webp",
         en: {
             title: "Ant Smash: Bug Smasher",
-            subtitle: "Fun tapping game",
-            desc: "A stress-relieving arcade game: tap to squash the ants before they escape, and protect your territory.",
+            subtitle: "Tap the ants, save the cake",
+            desc: "The ants have found your cake! They march in wave after wave, grab crumbs from your plate and run. Smash a thief before it escapes and the crumb goes back on the plate.",
             features: [
-                "Normal, fast, iron and boss ants, each with its own behavior",
+                "Defend 10 crumbs against waves that keep getting faster",
+                "Normal, fast and iron ants, plus a giant boss every fifth wave",
+                "Build combos up to x10 and fill the fury bar for double points",
                 "Ant Face Studio: put your own or a friend's photo on the Boss Ant",
-                "Build combos and beat your high score",
-                "Watch a quick ad to revive and keep your streak going"
+                "Two worlds: the picnic cloth and the garden"
             ],
-            techs: ["Unity", "C#", "iOS"]
+            techs: ["Swift", "SpriteKit", "iOS", "iPad"]
         },
         de: {
             title: "Ant Smash: Bug Smasher",
-            subtitle: "Lustiges Tipp-Spiel",
-            desc: "Ein entspannendes Arcade-Spiel: Tippe, um die Ameisen zu zerquetschen, bevor sie entkommen, und verteidige dein Revier.",
+            subtitle: "Tippe die Ameisen, rette den Kuchen",
+            desc: "Die Ameisen haben deinen Kuchen entdeckt! Welle um Welle schnappen sie sich Krümel von deinem Teller und rennen davon. Erwischst du eine Diebin rechtzeitig, landet der Krümel wieder auf dem Teller.",
             features: [
-                "Normale, schnelle, eiserne und Boss-Ameisen mit eigenem Verhalten",
+                "Verteidige 10 Krümel gegen immer schnellere Wellen",
+                "Normale, schnelle und eiserne Ameisen, dazu jede fünfte Welle ein riesiger Boss",
+                "Combos bis x10 und doppelte Punkte, wenn die Wutleiste voll ist",
                 "Ant Face Studio: Setze dein Foto oder das eines Freundes auf die Boss-Ameise",
-                "Sammle Combos und knacke deinen Highscore",
-                "Sieh dir eine kurze Werbung an, um weiterzuspielen"
+                "Zwei Welten: die Picknickdecke und der Garten"
             ],
-            techs: ["Unity", "C#", "iOS"]
+            techs: ["Swift", "SpriteKit", "iOS", "iPad"]
         },
         vi: {
             title: "Ant Smash: Đập Kiến",
-            subtitle: "Chạm để đập kiến",
-            desc: "Game arcade xả stress: chạm để đập lũ kiến trước khi chúng chạy thoát và bảo vệ lãnh thổ của bạn.",
+            subtitle: "Đập kiến, giữ miếng bánh",
+            desc: "Đàn kiến đã tìm ra miếng bánh của bạn! Chúng kéo tới từng đợt, tha vụn bánh rồi bỏ chạy. Đập trúng tên trộm trước khi nó thoát, vụn bánh sẽ về lại đĩa.",
             features: [
-                "Kiến thường, kiến nhanh, kiến sắt và kiến trùm, mỗi loại một kiểu di chuyển",
+                "Giữ 10 vụn bánh trước những đợt kiến ngày càng nhanh",
+                "Kiến thường, kiến nhanh, kiến sắt, và cứ 5 đợt có một kiến trùm khổng lồ",
+                "Nối combo tới x10, đầy thanh cuồng nộ thì được nhân đôi điểm",
                 "Ant Face Studio: ghép ảnh của bạn hoặc bạn bè lên kiến trùm",
-                "Nối combo và phá kỷ lục điểm của chính mình",
-                "Xem một quảng cáo ngắn để hồi sinh và chơi tiếp"
+                "Hai bối cảnh: khăn picnic và khu vườn"
             ],
-            techs: ["Unity", "C#", "iOS"]
+            techs: ["Swift", "SpriteKit", "iOS", "iPad"]
         }
     },
     "6758240079": {
@@ -405,8 +510,13 @@ function updateLanguageDOM(lang) {
     document.querySelectorAll('[data-i18n-aria]').forEach(el => {
         el.setAttribute('aria-label', t[el.dataset.i18nAria]);
     });
+    document.querySelectorAll('[data-promo]').forEach(img => {
+        const name = img.dataset.promo;  // e.g. "Doodle"
+        img.src = `assets/promo/${name.toLowerCase()}-${lang}.jpg`;
+        img.alt = t[`promo${name}Alt`];
+    });
     document.documentElement.lang = lang;
-    document.title = t.pageTitle;
+    document.title = t[document.documentElement.dataset.title || 'pageTitle'];
 
     document.querySelectorAll('.lang-btn').forEach(btn => {
         btn.classList.toggle('active', btn.dataset.lang === lang);
@@ -443,21 +553,30 @@ function initParticles() {
 const fallbackGames = [
     {
         "id": "6773718699",
-        "name": "Doodle Chef: Draw & Cook",
+        "name": "Doodle Chef: Draw & Cook Game",
         "genres": ["Games", "Casual", "Puzzle", "Education"],
         "price": 0.0,
-        "image": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/81/5a/9c/815a9cbc-c15e-6ed5-8afa-72c1a69cd7c7/AppIcon-0-0-1x_U007epad-0-1-85-220.png/512x512bb.jpg",
+        "image": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/01/54/75/015475e4-5369-6f38-c622-f8bdde81c8ae/AppIcon-0-0-1x_U007epad-0-1-85-220.png/512x512bb.jpg",
         "url": "https://apps.apple.com/app/doodle-chef/id6773718699",
         "subtitle": "Draw food, the game cooks it"
+    },
+    {
+        "id": "6850585100",
+        "name": "Coral Smash: Brick Breaker",
+        "genres": ["Games", "Entertainment", "Casual", "Action"],
+        "price": 0.0,
+        "image": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/8b/43/49/8b434938-0157-d119-b4d5-b756ac8b5768/AppIcon-0-0-1x_U007epad-0-1-85-220.png/512x512bb.jpg",
+        "url": "https://apps.apple.com/app/coral-smash-brick-breaker/id6850585100",
+        "subtitle": "Satisfying ball & paddle game"
     },
     {
         "id": "6758212034",
         "name": "Ant Smash: Bug Smasher",
         "genres": ["Games", "Action"],
         "price": 0.0,
-        "image": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/43/2b/5a/432b5a54-57aa-b5f7-3540-e7b146bdd5c7/AppIcon-0-0-1x_U007epad-0-1-0-85-220.png/512x512bb.jpg",
+        "image": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/22/f7/34/22f73496-f869-bde5-7279-8ba78182249b/AppIcon-0-0-1x_U007epad-0-1-85-220.png/512x512bb.jpg",
         "url": "https://apps.apple.com/app/ant-smash-bug-smasher/id6758212034",
-        "subtitle": "Fun tapping game"
+        "subtitle": "Tap the ants, save the cake"
     },
     {
         "id": "6758240079",
@@ -489,6 +608,7 @@ const fallbackGames = [
 ];
 
 async function fetchAndRenderGames() {
+    if (!document.getElementById('games-grid')) return;
     try {
         const response = await fetch('games.json');
         if (!response.ok) throw new Error('Network error');
@@ -568,6 +688,7 @@ function setupCardInteractions() {
 // ============================================================================
 function initModalController() {
     const modal = document.getElementById('project-modal');
+    if (!modal) return;  // promo.html has no modal
     document.getElementById('modal-close').addEventListener('click', () => modal.close());
     modal.addEventListener('click', (e) => {
         if (e.target === modal) modal.close();  // backdrop

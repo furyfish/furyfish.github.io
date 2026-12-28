@@ -1,0 +1,163 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light" data-title="promoPageTitle">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>6 Free iPhone Challenges - Furyfish Studio</title>
+    <meta name="description" content="Draw and let the game guess, don't smile at the cat, outlast 99 rivals: six free iPhone and iPad games and apps, each with a picture showing how it works.">
+    <link rel="canonical" href="https://furyfish.github.io/promo.html">
+    <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🐟</text></svg>">
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://furyfish.github.io/promo.html">
+    <meta property="og:title" content="6 Free iPhone Challenges - Furyfish Studio">
+    <meta property="og:description" content="Draw and let the game guess, don't smile at the cat, outlast 99 rivals: six free iPhone and iPad games and apps, each with a picture showing how it works.">
+    <meta property="og:image" content="https://furyfish.github.io/assets/og.jpg">
+    <meta name="twitter:card" content="summary_large_image">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Quicksand:wght@400;500;600;700&family=Nunito:wght@400;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css?v=2.2.1">
+    <style>
+        .promo-head { padding: 56px 0 40px; max-width: 720px; }
+        .promo-head h1 { font: 700 clamp(2rem, 1.3rem + 2.8vw, 3.2rem)/1.15 var(--font-heading); letter-spacing: -1px; text-wrap: balance; }
+        .promo-head p { margin-top: 14px; font-size: 1.15rem; color: var(--text-secondary); }
+        .promo-post { display: grid; grid-template-columns: minmax(0, 520px) minmax(0, 1fr); gap: 56px; align-items: center; margin-bottom: 88px; scroll-margin-top: 104px; }
+        .promo-post:nth-of-type(even) { grid-template-columns: minmax(0, 1fr) minmax(0, 520px); }
+        .promo-post:nth-of-type(even) img { order: 1; }
+        .promo-post img { display: block; width: 100%; height: auto; border-radius: var(--radius-lg); box-shadow: var(--shadow-hover); }
+        .promo-text { padding: 32px; background: var(--bg-card); border: 1px solid var(--border-color); border-radius: var(--radius-lg); box-shadow: var(--shadow-soft); }
+        .promo-text h2 { font: 700 1.25rem/1.3 var(--font-heading); color: var(--accent-text); }
+        .promo-text p { margin: 10px 0 24px; font: 600 clamp(1.25rem, 1.1rem + 0.7vw, 1.6rem)/1.4 var(--font-heading); text-wrap: pretty; }
+        @media (max-width: 768px) {
+            .promo-head { padding: 28px 0 24px; }
+            .promo-post, .promo-post:nth-of-type(even) { grid-template-columns: 1fr; gap: 16px; max-width: 520px; margin: 0 auto 56px; }
+            .promo-post:nth-of-type(even) img { order: 0; }
+            .promo-text { padding: 24px 20px; }
+        }
+    </style>
+</head>
+
+<body>
+    <!-- Accessibility Skip Link -->
+    <a href="#main-content" class="skip-link" data-i18n="skipLink">Skip to main content</a>
+
+    <!-- Ghibli Background Elements -->
+    <div class="bg-sky" aria-hidden="true"></div>
+    <div class="clouds" aria-hidden="true">
+        <div class="cloud cloud-1"></div>
+        <div class="cloud cloud-2"></div>
+        <div class="cloud cloud-3"></div>
+        <div class="cloud cloud-4"></div>
+    </div>
+    <div class="hills" aria-hidden="true">
+        <div class="hill hill-far"></div>
+        <div class="hill hill-mid"></div>
+        <div class="hill hill-near"></div>
+    </div>
+    <div class="floating-particles" id="particles" aria-hidden="true"></div>
+
+    <div class="container">
+        <nav class="nav-menu">
+            <a href="./" class="brand" aria-label="Furyfish Studio Home">
+                <span class="brand-icon">🐟</span>
+                <span class="brand-name">Furyfish Studio</span>
+            </a>
+
+            <div class="nav-links">
+                <a href="./#games" data-i18n="navGames">Games</a>
+                <a href="promo.html" aria-current="page" data-i18n="navPromo">Promo</a>
+                <a href="./#contact" data-i18n="navContact">Contact</a>
+                <a href="privacy.html" data-i18n="navPrivacy">Privacy</a>
+            </div>
+
+            <div class="nav-controls">
+                <!-- Theme Toggle -->
+                <button class="theme-toggle" type="button" id="theme-toggle" data-i18n-aria="themeToggle" aria-label="Dark mode">
+                    <span class="theme-icon-sun" aria-hidden="true">☀️</span>
+                    <span class="theme-icon-moon" aria-hidden="true">🌙</span>
+                    <div class="theme-toggle-dot"></div>
+                </button>
+
+                <!-- Language Switcher -->
+                <div class="lang-switcher">
+                    <button type="button" class="lang-btn active" data-lang="en">EN</button>
+                    <button type="button" class="lang-btn" data-lang="de">DE</button>
+                    <button type="button" class="lang-btn" data-lang="vi">VI</button>
+                </div>
+            </div>
+        </nav>
+
+        <main id="main-content">
+            <header class="promo-head">
+                <h1 data-i18n="promoTitle">Six little challenges. How many can you beat?</h1>
+                <p data-i18n="promoIntro">Read the dare, see how it works in the picture, then try it on your iPhone or iPad.</p>
+            </header>
+
+            <article class="promo-post" id="doodle">
+                <img src="assets/promo/doodle-en.jpg" data-promo="Doodle" width="1080" height="1350" fetchpriority="high" alt="Doodle Chef: you draw it, can Bo the bear guess it? Pick a dish, draw what it needs, then see if Bo got it right.">
+                <div class="promo-text">
+                    <h2>Doodle Chef</h2>
+                    <p data-i18n="promoDoodle">Draw a carrot and let Bo the bear guess what it is. Are your drawings good enough for Bo to recognize?</p>
+                    <a href="https://apps.apple.com/app/doodle-chef/id6773718699" target="_blank" rel="noopener noreferrer" class="btn-primary" data-i18n="promoCta">Try it free on the App Store</a>
+                </div>
+            </article>
+
+            <article class="promo-post" id="coral">
+                <img src="assets/promo/coral-en.jpg" data-promo="Coral" width="1080" height="1350" loading="lazy" alt="Coral Smash: sneak 1 ball inside, can it break 888 bricks? Shoot at the gap in the wall, one ball becomes three, let them bounce and break it all.">
+                <div class="promo-text">
+                    <h2>Coral Smash</h2>
+                    <p data-i18n="promoCoral">One ball, up to 888 bricks. Shoot it through a small gap, let it bounce around inside, and see if you can break them all.</p>
+                    <a href="https://apps.apple.com/app/coral-smash-brick-breaker/id6850585100" target="_blank" rel="noopener noreferrer" class="btn-primary" data-i18n="promoCta">Try it free on the App Store</a>
+                </div>
+            </article>
+
+            <article class="promo-post" id="ant">
+                <img src="assets/promo/ant-en.jpg" data-promo="Ant" width="1080" height="1350" loading="lazy" alt="Ant Smash: ants want your cake, can you stop them? Tap ants before they steal it, face a giant ant every fifth wave, and put a friend's face on it.">
+                <div class="promo-text">
+                    <h2>Ant Smash</h2>
+                    <p data-i18n="promoAnt">Ants are sneaking off with your cake, so tap fast to squash them. The giant one can even wear your best friend's face: would you still hit it?</p>
+                    <a href="https://apps.apple.com/app/ant-smash-bug-smasher/id6758212034" target="_blank" rel="noopener noreferrer" class="btn-primary" data-i18n="promoCta">Try it free on the App Store</a>
+                </div>
+            </article>
+
+            <article class="promo-post" id="emo">
+                <img src="assets/promo/emo-en.jpg" data-promo="Emo" width="1080" height="1350" loading="lazy" alt="Emo Kat: this cat is watching you, 5 seconds, no smile? Stare at the cat, say anything and it copies you, blow at the phone for bubbles.">
+                <div class="promo-text">
+                    <h2>Emo Kat</h2>
+                    <p data-i18n="promoEmo">Can you look at this cat for 5 seconds without smiling? It watches your face through the camera, so it knows if you cheat.</p>
+                    <a href="https://apps.apple.com/app/emo-kat/id6758240079" target="_blank" rel="noopener noreferrer" class="btn-primary" data-i18n="promoCta">Try it free on the App Store</a>
+                </div>
+            </article>
+
+            <article class="promo-post" id="toy">
+                <img src="assets/promo/toy-en.jpg" data-promo="Toy" width="1080" height="1350" loading="lazy" alt="Toy-Box Royale: grab a weapon, face 99 rivals, will you be the last one? Play real people or bots, find weapons and supplies, last one standing wins.">
+                <div class="promo-text">
+                    <h2>Toy-Box Royale</h2>
+                    <p data-i18n="promoToy">100 players enter, only one is left at the end. What place would you finish in?</p>
+                    <a href="https://apps.apple.com/app/toy-box-royale/id6842925344" target="_blank" rel="noopener noreferrer" class="btn-primary" data-i18n="promoCta">Try it free on the App Store</a>
+                </div>
+            </article>
+
+            <article class="promo-post" id="pass">
+                <img src="assets/promo/pass-en.jpg" data-promo="Pass" width="1080" height="1350" loading="lazy" alt="Mein Pass: German citizenship test, can you get 17 of 33 right? Real questions with translations, a 33-question mock test, and a list of what you got wrong.">
+                <div class="promo-text">
+                    <h2>Mein Pass</h2>
+                    <p data-i18n="promoPass">Get 17 of 33 questions right and you pass the German citizenship test. How many would you get today?</p>
+                    <a href="https://apps.apple.com/app/mein-pass-german-citizenship/id6763868677" target="_blank" rel="noopener noreferrer" class="btn-primary" data-i18n="promoCta">Try it free on the App Store</a>
+                </div>
+            </article>
+        </main>
+
+        <footer>
+            <div class="footer-content">
+                <p data-i18n="footerText">© 2026 Furyfish Studio · Made with 💚 and lots of ☕</p>
+                <a href="privacy.html" data-i18n="navPrivacy">Privacy Policy</a>
+            </div>
+        </footer>
+    </div>
+
+    <script src="main.js?v=2.5.0"></script>
+</body>
+
+</html>

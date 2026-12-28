@@ -37,4 +37,12 @@ if (process.argv.includes('--fix')) fs.writeFileSync('index.html', fresh);
 else assert(html === fresh, 'game list in index.html is out of date, run: node check.js --fix');
 for (const game of games) assert(fresh.includes(game.url), `${game.name}: not in index.html`);
 
+// promo.html: a post for every game, English text in step with main.js, an image per language
+const promo = fs.readFileSync('promo.html', 'utf8');
+for (const game of games) assert(promo.includes(game.url), `${game.name}: no post in promo.html`);
+for (const [, name] of promo.matchAll(/data-promo="(\w+)"/g)) {
+    for (const key of [`promo${name}`, `promo${name}Alt`]) assert(promo.includes(translations.en[key]), `promo.html: ${key} differs from main.js`);
+    for (const lang of ['en', 'de', 'vi']) assert(fs.existsSync(`assets/promo/${name.toLowerCase()}-${lang}.jpg`), `promo: missing ${name} image for ${lang}`);
+}
+
 console.log(`OK: ${games.length} games, 3 languages`);

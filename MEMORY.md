@@ -1,17 +1,19 @@
 # Dự án: furyfish-studio
  
-## 📅 Cập nhật mới nhất: 24/12/2026
+## 📅 Cập nhật mới nhất: 28/12/2026
  
 ### 🎮 Games
+- Thêm game: **Coral Smash** (App ID: 6850585100).
 - Thêm game: **Toy-Box Royale** (App ID: 6842925344).
 - Thêm app: **Mein Pass: German Citizenship** (App ID: 6763868677).
 - `update_games.py` tự tìm app mới theo Developer ID 1871483749.
 - Thêm game: **Doodle Chef** (App ID: 6773718699).
 - Thêm game: **Emo Kat** (App ID: 6758240079).
 - Tích hợp hình ảnh minh họa cho game:
-  - `assets/doodle_chef.png` (Doodle Chef)
-  - `assets/ant_smash.png` (Ant Smash: Bug Smasher)
-  - `assets/emo_kat.png` (Emo Kat)
+  - `assets/doodle_chef.webp` (Doodle Chef)
+  - `assets/coral_smash.webp` (Coral Smash)
+  - `assets/ant_smash.webp` (Ant Smash: Bug Smasher)
+  - `assets/emo_kat.webp` (Emo Kat)
  
 ### 🎨 UI/UX Enhancements
 - Nâng cấp **Game Cards** trên trang chủ:
